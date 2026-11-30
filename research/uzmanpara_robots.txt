@@ -1,0 +1,11 @@
+URL: https://uzmanpara.milliyet.com.tr/robots.txt
+FINAL: https://uzmanpara.milliyet.com.tr/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain
+BYTES: 89
+
+User-agent: *
+Disallow: /iframe/
+Disallow: /inc/
+Disallow: /c/
+Disallow: /kap-haberi/

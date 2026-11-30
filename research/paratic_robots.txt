@@ -1,0 +1,10 @@
+URL: https://piyasa.paratic.com/robots.txt
+FINAL: https://piyasa.paratic.com/robots.txt
+STATUS: 403
+CONTENT-TYPE: application/json
+BYTES: 451
+
+{
+  "messageTr": "Bu API yalnızca piyasa.paratic.com için kullanılan dahili bir API'dir. Dış kaynaklardan gelen isteklere kapalıdır. Ayrıca, bu tür yetkisiz kullanımlara karşı hukuki yaptırım uygulama hakkımız saklıdır.",
+  "messageEn": "This API is an internal service used exclusively by piyasa.paratic.com. Requests from external sources are not accepted. We reserve the right to take legal action against any unauthorized use."
+}

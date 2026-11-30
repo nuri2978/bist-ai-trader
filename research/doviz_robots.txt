@@ -1,0 +1,9 @@
+URL: https://borsa.doviz.com/robots.txt
+FINAL: https://borsa.doviz.com/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain;charset=UTF-8
+BYTES: 63
+
+User-agent: *
+Allow: /
+Sitemap: https://borsa.doviz.com/sitemap

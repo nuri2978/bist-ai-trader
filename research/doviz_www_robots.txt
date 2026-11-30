@@ -1,0 +1,11 @@
+URL: https://www.doviz.com/robots.txt
+FINAL: https://www.doviz.com/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain;charset=UTF-8
+BYTES: 98
+
+User-agent: *
+Allow: /
+Disallow: /user-api/
+Disallow: /api/
+Sitemap: https://www.doviz.com/sitemap

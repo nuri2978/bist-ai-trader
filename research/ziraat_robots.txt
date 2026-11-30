@@ -1,0 +1,11 @@
+URL: https://www.ziraatyatirim.com.tr/robots.txt
+FINAL: https://www.ziraatyatirim.com.tr/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain; charset=utf-8
+BYTES: 97
+
+User-agent: *
+Disallow: /*.pdf$
+Allow: /
+
+Sitemap: https://www.ziraatyatirim.com.tr/sitemap.xml
