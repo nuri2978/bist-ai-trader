@@ -1,0 +1,572 @@
+URL: https://www.isyatirim.com.tr/tr-tr/Sayfalar/default.aspx
+FINAL: https://www.isyatirim.com.tr/tr-tr/Sayfalar/default.aspx
+STATUS: 200
+CONTENT-TYPE: text/html; charset=utf-8
+BYTES: 162904
+
+ 
+ İş Yatırım | Hisse Senedi, Döviz ve Yatırım Danışmanlığı 
+ PİYASA VERİLERİ 
+ BIST 
+ 10.945 
+ VIOP 
+ 14.175 
+ $/₺ 
+ 50,8066 
+ €/₺ 
+ 55,3448 
+ Yurt İçi Piyasalar 
+ Uluslararası Piyasalar 
+ Endeks Seçin 
+ XU100 
+ VIOP 
+ USD/TRY 
+ BIST BANKA 
+ SON 
+ ÖNCEKİ KAPANIŞ 
+ DEĞİŞİM (%) 
+ XU100
+ 10.945
+ 10.977
+ -0,29
+ VIOP
+ 14.175
+ 14.192
+ -0,12
+ USD/TRY
+ 50,8066
+ 50,7737
+ 0,06
+ BIST BANKA
+ 14.644
+ 14.705
+ -0,41
+ BIST Endekslerinin Tümünü Göster 
+ BIST Endekslerinin Tümünü Göster 
+ Endeks Seçin 
+ DOW JONES 
+ DAX 
+ ALTIN 
+ BRENT 
+ SON 
+ ÖNCEKİ KAPANIŞ 
+ DEĞİŞİM (%) 
+ ALTIN
+ 3.628,87
+ 3.653,79
+ -0,69
+ BRENT
+ 90,49
+ 90,07
+ 0,47
+ EUR/USD
+ 1,09
+ 1,09
+ -0,47
+ Tüm Döviz Kurlarını Göster 
+ Tüm Döviz Kurlarını Göster 
+ İş Yatırım 
+ BİZİ TANIYIN 
+ Hakkımızda 
+ Kısaca İş Yatırım 
+ Kurumsal Değerler, Misyon ve Vizyon 
+ Kronoloji 
+ Ortaklık Yapısı 
+ Yönetim Kurulu 
+ Yürütme Kurulu 
+ Organizasyon Şeması 
+ Sürdürülebilirlik ve Sosyal Sorumluluk 
+ İnsan Kaynakları 
+ İş Yatırım'da Kariyer 
+ Ücret Politikası ve Yan Haklar 
+ Performans ve Kariyer Yönetimi 
+ İş Yatırım'da Hayat 
+ Yatırımcı İlişkileri 
+ ISMEN Getiri Hesap Makinesi 
+ Temettü Ödemeleri 
+ Sermaye Artırımları 
+ İmtiyaz Bilgileri 
+ Özel Durum Açıklamaları 
+ Sıkça Sorulan Sorular 
+ Finansal Raporlar 
+ Yatırımcı Sunumları 
+ Kurumsal Yönetim 
+ ISMEN 
+ Fiyat Performansı 
+ Yatırımcı İlişkileri 
+ İletişim 
+ Kapat 
+ HİZMETLER 
+ Kurumsal Finansman 
+ Hakkında 
+ Hizmetler 
+ Tecrübeler 
+ Ödüller 
+ Duyurular 
+ İletişim Bilgisi 
+ Yatırım Danışmanlığı 
+ Portföy Yönetimi 
+ Şubelerimiz 
+ Nasıl Hesap Açabilirim? 
+ Kapat 
+ ÜRÜNLER 
+ Pay Piyasası 
+ Pay Piyasası İşleyişi 
+ Pazarlar 
+ İşlem Saatleri 
+ Halka Arz 
+ VİOP 
+ Teminatlar 
+ İşlem Gören Kontratlar 
+ Tezgahüstü Türev Ürünler 
+ Repo 
+ Yatırım Fonları 
+ Uluslararası 
+Piyasalar 
+ Sabit Getirili Menkul Kıymetler 
+ Foreks 
+ İş Varant 
+ Yapılandırılmış Borçlanma Araçları 
+ Piyasa Yapıcılığı 
+ Likidite Sağlayıcılığı 
+ Nemalandırma Politikası 
+ Takasbank Merkezi Karşı Taraf (MKT) Hizmeti 
+ Şubelerimiz 
+ Nasıl Hesap Açabilirim? 
+ Kapat 
+ ANALİZ 
+ Analiz Özet 
+ Hisse Senetleri 
+ Hisse Senedi Arama Hisse Seçiniz... A1CAP | A1 Capital A1YEN | Kartal Yenilenebili Enerji AAGYO | Ağaoğlu GYO ACSEL | Acıselsan Acıpayam Selüloz ADEL | Adel Kalemcilik ADESE | Adese AVM ADGYO | Adra GYO AEFES | Anadolu Efes AFYON | Afyon Çimento AGESA | Agesa Hayat ve Emeklilik AGHOL | Anadolu Grubu Holding AGROT | Agrotech Yüksek Teknoloji AGYO | Atakule GYO AHGAZ | Ahlatçı Doğalgaz AHSGY | Ahes GYO AKBNK | Akbank AKCNS | Akçansa AKENR | Akenerji AKFGY | Akfen GYO AKFIS | Akfen İnşaat AKFYE | Akfen Yenilenebilir Enerji AKGRT | Aksigorta AKHAN | Akhan Un AKMGY | Akmerkez GYO AKSA | Aksa AKSEN | Aksa Enerji AKSGY | Akis GYO AKSUE | Aksu Enerji AKYHO | Akdeniz Yatırım Holding ALARK | Alarko Holding ALBRK | Albaraka Türk ALBTN | Albayrak Hazır Beton ALCAR | Alarko Carrier ALCTL | Alcatel Teletaş ALFAS | Alfa Solar ALGYO | Alarko GYO ALKA | Alkim Kağıt ALKIM | Alkim ALKLC | Altınkılıç Gıda ALTNY | Altınay Savunma ALVES | Alves Kablo ANELE | Anel Elektrik ANGEN | Anatolia Biyoteknoloji ANHYT | Anadolu Hayat Emeklilik A.Ş. ANSGR | Anadolu Sigorta ARASE | Doğu Aras Enerji ARCLK | Arçelik ARDYZ | ARD Grup Bilişim ARENA | Arena Bilgisayar ARFYE | Arf Bio Enerji ARMGD | Armada Gıda ARSAN | Arsan Holding ARTMS | Artemis Halı ARZUM | Arzum Ev Aletleri ASELS | Aselsan ASGYO | Asce GYO ASTOR | Astor Enerji ASUZU | Anadolu Isuzu ATAGY | Ata GYO ATAKP | Atakey Patates ATATP | ATP Bilgisayar ATATR | Ata Turizm ATEKS | Akın Tekstil ATLAS | Atlas YO ATSYH | Atlantis YO AVGYO | Avrasya YO AVHOL | Avrupa Yatırım Holding AVOD | Avod Kurutulmuş Gıda AVPGY | Avrupakent GYO AVTUR | Avrasya Petrol&Turistik Tesis AYCES | Altınyunus Çesme AYDEM | Aydem Enerji AYEN | Ayen Enerji AYES | Ayes Çelik Hasır & Çit AYGAZ | Aygaz AZTEK | Aztek Teknoloji BAGFS | Bandırma Gübre Fabrikaları A.Ş BAHKM | Bahadır Kimya BAKAB | Bak Ambalaj BALAT | Balatacılar Balatacılık BALSU | Balsu Gıda BANVT | Banvit BARMA | Barem Ambalaj BASCM | Baştaş Başkent Çimento Sanayi BASGZ | Başkent Doğalgaz BAYRK | Bayrak EBT Taban BEGYO | Batı Ege GYO BERA | Bera Holding BESLR | Besler Gıda BESTE | Best Brands Grup BETAE | Beta Enerji BEYAZ | Beyaz Filo BFREN | Bosch Fren BIENY | Bien Yapı BIGCH | BigChefs BIGEN | Birleşim Grup Enerji BIGTK | Big Medya BIMAS | Bim Birleşik Mağazalar A.Ş BINBN | BinBin BINHO | 1000 Yatırımlar BIOEN | Biotrend Enerji BIZIM | Bizim Toptan BJKAS | Beşiktaş BKRGY | Bakırcı GYO BLCYT | Bilici Yatırım BLUME | Blume Metal Kimya BMSCH | BMS Çelik Hasır BMSTL | BMS Birleşik Metal BNTAS | Bantaş Bandırma Ambalaj BOBET | Boğaziçi Beton BORLS | Borlease Otomotiv BORSK | Bor Şeker BOSSA | Bossa BRISA | Brisa BRKO | Birko Mensucat BRKSN | Berkosan Yalıtım BRKVY | Birikim Varlık BRLSM | Birlesim Mühendislik BRMEN | Birlik Mensucat BRSAN | Borusan Birleşik Boru Fab. BRYAT | Borusan Yatırım BSOKE | Batıçim Çimento BTCIM | Batıçim BUCIM | Bursa Çimento BULGS | Bulls GSYO BURCE | Burçelik BURVA | Burçelik Vana Sanayii BVSAN | Bülbüloğlu Vinç BYDNR | Baydöner CANTE | Çan2 Termik A.S CASA | Casa Emtia Petrol Kim.Tür.AŞ CATES | Çates Elektrik CCOLA | Coca-Cola İçecek A.Ş CELHA | Çelik Halat CEMAS | Çemaş Döküm CEMTS | Çemtas CEMZY | Cem Zeytin CEOEM | CEO Event Medya CGCAM | Çağdaş Cam CIMSA | Çimsa CITAS | Çitlekçi Gıda CLEBI | Çelebi CMBTN | Çimbeton CMENT | Çimentaş CONSE | Consus Enerji COSMO | Cosmos Yatırım Holding CRDFA | Creditwest Faktoring CRFSA | Carrefoursa CUSAN | Çuhadaroğlu Metal CVKMD | Cvk Maden CWENE | Cw Enerji DAGI | Dagi Giyim DAPGM | Dap Gayrimenkul DARDL | Dardanel DCTTR | Dct Trading DENGE | Denge Holding DERHL | Derlüks Yatırım Holding DERIM | Derimod DESA | Desa Deri Sanayii DESPC | Despec Bilgisayar DEVA | Deva Holding DGATE | Datagate DGGYO | Doğuş GYO DGNMO | Doğanlar Mobilya DIRIT | Diriteks Diriliş Tekstil DITAS | Ditaş BDY DMRGD | DMR Unlu Mamüller DMSAS | Demisaş DNISI | Dinamik Isı Yalıtım DOAS | Doğuş Otomotiv DOCO | DO & CO Aktiengesellschaft DOFER | Dofer Yapı DOFRB | Dof Robotik DOGUB | Doğusan DOHOL | Doğan Holding DOKTA | Döktaş Dökümcülük DSTKF | Destek Finans Faktoring DUNYH | Dünya Holding DURDO | Duran Doğan Basım DURKN | Durukan Şekerleme DYOBY | DYO Boya DZGYO | Deniz GYO EBEBK | Ebebek ECILC | Eczacıbaşı İlaç ECOGR | Ecogreen ECZYT | Eczacıbaşı Yatırım EDATA | E-Data Teknoloji EDIP | Edip Gayrimenkul Yat. San. EFOR | Efor Yat. San. EGEEN | Ege Endüstri EGEGY | Egeyapı GYO EGEPO | Egepol Hastanesi EGGUB | Ege Gübre EGPRO | Ege Profil EGSER | Ege Seramik EKDMR | Ekinciler EKGYO | Emlak Konut GYO EKIM | Ekim Turizm EKIZ | Ekiz Yağ ve Sabun EKOS | Ekos Teknoloji EKSUN | Eksun Gıda ELITE | Elite Organik Gıda EMKEL | Emek Elektrik EMNIS | Eminiş Ambalaj EMPAE | Empa Elektronik ENDAE | Enda Enerji ENERY | Enerya Enerji ENJSA | Enerjisa Enerji ENKAI | Enka İnşaat ENPRA | Enpara ENSRI | Ensari Deri ENTRA | Ic Enterra Yenilenebilir EPLAS | Egeplast ERBOS | Erbosan ERCB | Erciyas Çelik Boru EREGL | Ereğli Demir Çelik ERSU | Ersu Gıda ESCAR | Escar Filo ESCOM | Escort Teknoloji ESEN | Esenboğa Elektrik ETILR | Etiler Gıda ETYAT | Euro Trend Yatırım EUHOL | Euro Yatırım EUKYO | Euro Kapital Yatırım Ortaklığı EUPWR | Europower Enerji EUREN | Europen Endüstri EUYO | Euro Menkul EYGYO | EYG Gayrimenkul FADE | Fade Gıda Yatırım FENER | Fenerbahce Futbol A.Ş. FLAP | Flap Kongre Hiz.Oto.Tur.A.Ş FMIZP | F-M İzmit Piston FONET | Fonet Bilgi Teknolojileri FORMT | Formet Metal ve Cam Sanayii FORTE | Forte Bilgi İletişim FRIGO | Frigo Pak Gıda FRMPL | Formül Plastik FROTO | Ford Otosan FZLGY | Fuzul Gayrimenkul GARAN | Garanti Bankası GARFA | Garanti BBVA Faktoring GATEG | Gate Group GEDIK | Gedik Yatırım GEDZA | Gediz Ambalaj Sanayi GENIL | Gen İlaç GENKM | Gentaş Kimya GENTS | Gentaş GEREL | Gersan Elektrik GESAN | Girişim Elektrik GIPTA | Gıpta GLBMD | Global Menkul Değerler GLCVY | Gelecek Varlık Yön. GLRMK | Gülermak Ağır Sanayi GLRYH | Güler Yatırım Holding GLYHO | Global Yatırım Holding GMTAS | Gimat Mağazacılık GOKNR | Göknur Gıda GOLDA | Golda Gıda GOLTS | Göltaş Çimento GOODY | Goodyear GOZDE | Gözde Girisim Sermayesi GRNYO | Garanti YO GRSEL | Gürsel Taşımacılık GRTHO | GrainTurk Tarım GSDDE | GSD Denizcilik Gayrimenkul İnş GSDHO | GSD Holding A.Ş. GSRAY | Galatasaray Sportif A.Ş GUBRF | Gübre Fabrikaları GUNDG | Gündoğdu Gıda GWIND | Galata Wind Enerji GZNMI | Gezinomi Seyahat HALKB | Halkbank HATEK | Hateks Hatay Tekstil HATSN | Hat-San HDFGS | Hedef Girişim Sermayesi HEDEF | Hedef Holding HEKTS | Hektaş HKTM | Hidropar HLGYO | Halk GYO HOROZ | Horoz Lojistik HRKET | Hareket Proje HTTBT | Hitit Bilgisayar HUBVC | Hub Girişim Ser. Y.O. HUNER | Hun Enerji HURGZ | Hürriyet ICBCT | ICBC Turkey Bank ICUGS | Icu Girişim Ser. Y.O. IDGYO | İdealist GYO IEYHO | Işıklar Enerji ve Yapı Holding IHAAS | İhlas Haber Ajansı IHEVA | İhlas Ev Aletleri IHGZT | İhlas Gazetecilik IHLAS | İhlas Holding IHLGM | İhlas Gayrimenkul IHYAY | İhlas Yayın Holding IMASM | İmaş Makine INDES | İndeks Bilgisayar INFO | İnfo Yatırım INGRM | İngram Bilişim INTEK | Innosa Teknoloji INTEM | İntema INTET | Intetra Teknoloji INVEO | İnveo Yatırım Holding INVES | Investco Holding ISATR | İş Bankası (A) ISBIR | İşbir Holding ISBTR | İş Bankası (B) ISCTR | İş Bankası (C) ISDMR | İskenderun Demir Çelik ISFIN | İş Finansal Kiralama ISGSY | İş Girişim ISGYO | İş GYO ISKPL | Işıklar Plastik ISKUR | İş Bankası Kurucu ISMEN | İş Yatırım ISSEN | İşbir Sentetik ISVEA | İsvea Seramik ISYAT | İs YO IZENR | İzdemir Enerji IZFAS | İzmir Fırça IZINV | İz Yatırım Holding IZMDC | İzmir Demir Çelik JANTS | Jantsa Jant KAPLM | Kaplamin KARCL | Kardemir Çelik Sanayi KAREL | Karel Elektronik KARSN | Karsan Otomotiv KARTN | Kartonsan KATMR | Katmerciler Araç Üstü Ekipman KAYSE | Kayseri Şeker KBORU | Kuzey Boru KCAER | Kocaer Çelik Sanayi KCHOL | Koç Holding KENT | Kent Gıda KERVN | Kervansaray Yat. Holding KFEIN | Kafein Yazılım KGYO | Koray GYO KIMMR | Ersan Alışveriş Hizmetleri KLGYO | Kiler GYO KLKIM | Kalekim Kimyevi Maddeler KLMSN | Klimasan KLNMA | T. Kalkınma Bankası KLRHO | Kiler Holding KLSER | Kaleseramik KLSYN | Koleksiyon Mobilya KLYPV | Kalyon Güneş Teknolojileri KMPUR | Kimteks Poliüretan KNFRT | Konfrut Gıda KOCMT | Koç Metalurji KONKA | Konya Kağıt KONTR | Kontrolmatik Teknoloji KONYA | Konya Çimento KOPOL | Koza Polyester KORDS | Kordsa Teknik Tekstil KOTON | Koton KPEKS | Kapeks Kimya KRDMA | Kardemir (A) KRDMB | Kardemir (B) KRDMD | Kardemir (D) KRGYO | Korfez GYO KRONT | Kron Teknoloji KRPLS | Koroplast Temizlik Ambalaj KRSTL | Kristal Kola KRTEK | Karsu Tekstil KRVGD | Kervan Gıda KSTUR | Kuştur Turizm KTLEV | Katılımevim KTSKR | Kütahya Şeker KUTPO | Kütahya Porselen KUVVA | Kuvva Gıda KUYAS | Kuyas Yatırım AŞ KZBGY | Kızılbük GYO KZGYO | Kuzugrup GYO LIDER | Lider Turizm LIDFA | Lider Faktoring LILAK | Lila Kağıt LINK | Link Bilgisayar LKMNH | Lokman Hekim Engurusag LMKDC | Limak Doğu Anadolu Çimento LOGO | Logo Yazılım LRSHO | Loras Holding LUKSK | Lüks Kadife LXGYO | Luxera GYO LYDHO | Lydia Holding LYDYE | Lydia Yeşil Enerji MAALT | Marmaris Altınyunus MACKO | Maçkolik MAGEN | Margün Enerji MAKIM | Makim Makina MAKTK | Makina Takım MANAS | Manas Enerji Yönetimi MARBL | Tureks Turunç MARMR | Marmara Holding MARTI | Martı Otel İşletmeleri MASFN | Masfen Enerji MAVI | Mavi Giyim Sanayi Tic.A.S MCARD | MetropolCard MEDTR | Meditera Tıbbi Malzeme MEGAP | Mega Polietilen Köpük MEGMT | Mega Metal MEKAG | Meka Beton MEPET | MEPET Metro MERCN | Mercan Kimya MERIT | Merit Turizm Yatırım MERKO | Merko Gıda METEN | Metgün Enerji METRO | Metro Tic. Mali Yat. MEYSU | Meysu Gıda MGROS | Migros MHRGY | Mhr GYO MIATK | Mia Teknoloji MMCAS | MMC San.ve Tic. Yatırımlar A.Ş MNDRS | Menderes Tekstil MNDTR | Mondi Tire MOBTL | Mobitel İletişim MOGAN | Mogan Enerji MOPAS | Mopaş MPARK | MLP Sağlık Hizmetleri MRGYO | Martı GYO MRSHL | Marshall MSGYO | Mistral GYO MTRKS | Matriks Finansal Teknolojiler MTRYO | Metro YO MZHLD | Mazhar Zorlu Holding NATEN | Naturel Yenilenebilir Enerji NETAS | Netaş NETCD | Netcad Yazılım NETGL | Net Global NIBAS | Niğde Beton Sanayi NTGAZ | Naturel Gaz NTHOL | Net Holding NUGYO | Nurol GYO NUHCM | Nuh Çimento OBAMS | Oba Makarnacılık OBASE | Obase Bilgisayar Danışmanlık ODAS | Odaş Elektrik Üretim ODINE | Odine Solutions OFSYM | Ofis Yem ONCSM | Oncosem ONRYT | Onur Yüksek Teknoloji ORCAY | Ortaköy Çay Sanayi ORGE | ORGE Enerji Elektrik ORMA | Orma Orman Mahsulleri ORZAX | Orzaks İlaç OSMEN | Osmanlı Menkul Değ. OSTIM | Ostim Endüst. Yatırımlar OTKAR | Otokar OTTO | Otto Holding OYAKC | Oyak Çimento OYAYO | Oyak Yatırım Ortaklığı OYLUM | Oylum Sınai Yatırımlar OYYAT | Oyak Yatırım OZATD | Özata Denizcilik OZGYO | Özderici GYO OZKGY | Özak GYO OZRDN | Özerden Plastik OZSUB | Özsu Balık OZYSR | Özyaşar Tel PAGYO | Panora GYO PAHOL | Pasifik Holding PAMEL | Pamel Yenilenebilir Elekt. PAPIL | Papilon Savunma PARSN | Parsan PASEU | Pasifik Eurasia PATEK | Pasifik Teknoloji PCILT | PC İletişim ve Medya PEKGY | Peker GYO PENGD | Penguen Gıda PENTA | Penta Teknoloji PETKM | Petkim PETUN | Pınar Et ve Un PGSUS | Pegasus Hava Taşımacılığı PINSU | Pınar Su PKART | Plastikkart A.Ş PKENT | Petrokent PLTUR | Platform Turizm PNLSN | Panelsan Çatı Cephe PNSUT | Pınar Süt POLHO | Polisan Holding POLTK | Politeknik Metal PRDGS | Pardus Girişim PRKAB | Prysmian Kablo PRKME | Park Elek. Madencilik PRZMA | Prizma Pres Matbaacılık PSDTC | Pergamon Status PSGYO | Pasifik GYO QNBFK | QNB Finans Fin. Kir. QNBTR | QNB Bank QUAGR | QUA Granite QUICK | Quick Sigorta RALYH | Ral Yatırım Holding RAYSG | Ray Sigorta REEDR | Reeder RGYAS | Rönesans Gayrimenkul RNPOL | Rainbow Polikarbonat RODRG | Rodrigo Tekstil RTALB | RTA laboratuvarlari RUBNS | Rubenis Tekstil RUZYE | Ruzy Madencilik ve Enerji RYGYO | Reysaş GYO RYSAS | Reysaş Taşımacılık SAFKR | Safkar Ege Soğutmacılık SAHOL | Sabancı Holding SAMAT | Saray Matbaacılık SANEL | San-El Muhendislik SANFM | Sanifoam Sünger Sanayi SANKO | Sanko Pazarlama SARAE | Şa-Ra Enerji SARKY | Sarkuysan SASA | Sasa Polyester Sanayi A.Ş. SAYAS | Say Yenilenebilir Enerji SDTTR | SDT Uzay SEGMN | Seğmen Gıda SEGYO | Şeker GYO SEKFK | Şeker Finansal Kiralama A.Ş SEKUR | Sekuro Plastik SELEC | Selçuk Ecza Deposu SELVA | Selva Gıda SERNT | Seranit Granit SEYKM | Seyitler Kimya SILVR | Silverline SISE | Şişecam SKBNK | Şekerbank SKTAS | Söktaş SKYLP | Skyalp Fin. Tek.ve Danışmanlık SKYMD | Şeker Yatırım SMART | Smartiks Yazılım SMRTG | Smart Güneş Enerjisi SMRVA | Sümer Varlık Yönetim SNGYO | Sinpas GYO SNICA | Sanica Isı Sanayi SNPAM | Sönmez Pamuklu SODSN | Sodaş Sodyum Sanayii SOHOE | Soho Giyim SOKE | Söke Değirmencilik SOKM | Şok Marketler SONME | Sönmez Filament SRVGY | Servet GYO SSAAT | Saat ve Saat SUMAS | Sumas Mobilya SUNTK | Sun Tekstil SURGY | Sur GYO SUWEN | Suwen Tekstil SVGYO | Savur GYO TABGD | Tab Gıda TARKM | Tarkim TATEN | Tatlıpınar Enerji TATGD | Tat Gıda TAVHL | TAV Holding TBORG | Tuborg TCELL | Turkcell TCKRC | Kıraç Galvaniz TDGYO | Trend GYO TEHOL | Tera Holding TEKTU | Tek-Art Turizm TEZOL | Europap Tezol TGSAS | TGS Dış Ticaret THYAO | Türk Hava Yolları TKFEN | Tekfen Holding TKNKA | Teknika Plastik TKNSA | Teknosa İç ve Dış Tic. TLMAN | Trabzon Liman İşletmeciliği TMPOL | TE-MAPOL Polimer Plastik TMSN | Tümosan Motor ve Traktör TNZTP | Tapdi Oksijen TOASO | Tofaş Fabrika TRALT | Türk Altın TRCAS | Turcas Holding TRENJ | TR Doğal Enerji Kaynakları TRGYO | Torunlar GYO TRHOL | Tera Finansal Yat. Holding TRILC | Turk İlaç ve Serum Sanayi TRMET | TR Anadolu Metal TSGYO | TSKB GYO TSKB | TSKB TSPOR | Trabzonspor A.Ş TTKOM | Türk Telekom TTRAK | Türk Traktör TUCLK | Tuğçelik Alüminyum ve Metal TUKAS | Tukaş TUPRS | Tüpraş TUREX | Tureks Tur.Taşımacılık TURGG | Türker Proje Gay.Gel. TURSG | Türkiye Sigorta UCAYM | Üçay Mühendislik UFUK | Ufuk Yat.Yön.ve Gay. AŞ. ULAS | Ulaşlar Turizm Yatırımları ULKER | Ülker Bisküvi ULUFA | Ulusal Faktoring ULUSE | Ulusoy Elektrik ULUUN | Ulusoy Un UNLU | Ünlü Yatırım Holding USAK | Uşak Seramik USHOL | Marka Yatırım Holding VAKBN | Vakıfbank VAKFA | Vakıf Faktoring VAKFN | Vakıf Fin. Kir. VAKKO | Vakko Tekstil VANGD | Vanet Gıda Sanayi VBTYZ | VBT Yazılım VERTU | Verusatürk Girişim Sermayesi VERUS | Verusa Holding VESBE | Vestel Beyaz Esya VESTL | Vestel Elektronik VEYAS | Vangölü Enerj VKFYO | Vakıf YO VKGYO | Vakıf GYO VKING | Viking Kağıt VRGYO | Vera GYO VSNMD | Vişne Madencilik YAPRK | Yaprak Süt & Besi Çiftlikleri YATAS | Yataş Yatak YAYLA | Yayla Enerji Uretim Turizm YBTAS | Yibitaş İnş. Malzemeleri YEOTK | YEO Teknoloji YESIL | Yeşil Yatırım Holding YGGYO | Yeni Gimat GYO YIGIT | Yiğit Akü YKBNK | Yapı Kredi Bankası YKSLN | Yükselen Çelik YONGA | Yonga Mobilya Sanayi YUNSA | Yünsa YYAPI | Yesil Yapi YYLGD | Yayla Agro Gıda ZEDUR | Zedur Enerji ZERGY | Zeray GYO ZGYO | Z GYO ZOREN | Zorlu Enerji ZRGYO | Ziraat GYO 
+ Tüm Hisse Senetleri 
+ Endeksler 
+ Temel Değerler ve Oranlar 
+ Tarihsel Fiyat Bilgileri 
+ Gelişmiş Hisse Arama 
+ İş Yatırım'ın Önerileri 
+ Hisse Tavsiyeleri 
+ Takip Listesi 
+ Sektörel Öneri Sayıları 
+ Toplam Öneri Sayıları 
+ VİOP 
+ Döviz Kurları 
+ Tüm Döviz Kurları 
+ Dolara Karşı GOÜ Para Birimleri 
+ Emtia 
+ SGMK 
+ Borsa Yatırım Fonları (BYF) 
+ Araştırma Raporları 
+ Haberler 
+ Ajanda 
+ Yatırımcının 
+ Hesap Makinesi 
+ Kapat 
+ EN 
+ Kapat 
+ İş Yatırım
+ Nasıl Hesap Açabilirim? 
+ bilgi@isyatirim.com.tr 
+ + 90 (212) 350 24 24 
+ Nasıl Hesap Açabilirim 
+ Piyasa yorumlarını izlemek için Youtube kanalımıza abone 
+ olun! ABONE OL 
+ İşlem Kanalları
+ 1/8
+ TradeMaster Mobile
+ TradeMaster WEB
+ TradeMaster Masaüstü
+ Herkese Borsa
+ İş Varant Mobil
+ TradeMaster FX
+ İş Bankası İşlem Kanalları
+ Diğer İşlem Kanalları
+ TradeMaster Mobile
+ Yatırım dünyasındaki en geniş işlem seçeneğini tek bir uygulama altında birleştiren yeni nesil işlem platformu TradeMaster Mobile ile yurt içi ve yurt dışı piyasalarda işlem yapmak artık çok daha kolay!
+ Kişiselleştirilebilir portföy ekranı ile hesabınızdaki kıymetleri istenilen kolon başlıklarında takip edebilir, kısayol tuşları ile hızlıca alım-satım ekranlarına ulaşabilirsiniz. Canlı veriler ile piyasayı izlerken, grafikler, teknik göstergeler ve daha fazlası ile donatılmış gelişmiş analiz araçlarını kullanabilirsiniz. Yurt içi ve yurt dışı piyasalar ile ilgili önemli gelişmeler ve İş Yatırım önerilerini anlık bildirimler ile takip edebilirsiniz. Uygulama içerisinden TradeMaster International ile birçok farklı borsada hisse senedi ve vadeli kontrat işlemlerini kolay ve hızlı olarak yapabilirsiniz.
+ Detaylı bilgi için lütfen tıklayın .
+ TradeMaster WEB
+ Geniş tarayıcı desteği ile erişilebilen Web tabanlı işlem platformumuzu internet bağlantısı olan her yerden iki faktör kimlik doğrulama ile giriş yaparak kullanabilirsiniz.
+ Canlı veriler ile piyasaları takip ederken Borsa İstanbul Pay Piyasası, VİOP ve yatırım fonlarında alım satım yapabilir, geçmiş işlemleriniz ve hesap raporlarınızı görüntüleyebilir, hesaplarınıza para yatırma çekme işlemleri gerçekleştirebilirsiniz.
+ Platform içerisinden tek tıkla ulaşabileceğiniz TradeMaster International ile yurt dışı piyasalarda da işlem gerçekleştirebilirsiniz.
+ Platformun detaylı kılavuzu için lütfen tıklayın .
+ TradeMaster Masaüstü
+ İş Yatırım’ın geliştirdiği TradeMaster masaüstü platformunu bilgisayarınıza kurabilir ve kullanışlı menüler ile yatırım işlemlerini hızla ve kolaylıkla gerçekleştirebilirsiniz. Kendisini otomatik olarak güncel tutan platformumuz, her zaman en yeni sürüm ile çalışma ve en son eklenen özelliklerini kullanabilme olanağı sunar.
+ Platformun kurulum kılavuzuna buradan ulaşabilirsiniz.
+ Herkese Borsa
+ İş Yatırım güvencesiyle tamamen dijital ve şubesiz deneyim sunan yeni nesil süper uygulamamız Herkese Borsa ile portföy alt limit şartı olmadan, Borsa İstanbul Pay Piyasası ve VİOP’ da işlem hacmine göre güncellenen avantajlı komisyon oranlarıyla işlem yapabilir, yatırım fonu alıp satabilir ve halka arzlara talep iletebilirsiniz.
+ Herkese Borsa hesabınız ile aşağıdaki kanallardan emir iletebilirsiniz.
+ Herkese Borsa Mobil Platform
+ Herkese Borsa Web
+ İş Varant Mobil (varant işlemleri için)
+ Matriks Trader
+ Fintables Mobil
+ Fintables Web
+ Detaylı bilgi için lütfen tıklayın . 
+ İş Varant Mobil
+ Varantlar yatırımcıya, dayanak varlığı ya da göstergeyi önceden belirlenen bir fiyattan belirli bir tarihte veya belirli bir tarihe kadar alma ya da satma hakkı veren ve bu hakkın kaydi teslimat ya da nakit uzlaşı ile kullanıldığı menkul kıymet niteliğindeki sermaye araçlarıdır.
+ İş Varant Mobil uygulamasından, Herkese Borsa hesabınız ile İş Yatırım varantlarında komisyonsuz işlem yapabilirken, demo hesap açarak varant piyasasını canlı veriler ile takip edebilirsiniz. 
+ Uygulama ile ilgili detaylı bilgi için lütfen tıklayın .
+ TradeMaster FX
+ Spot olacak şekilde ülkelerin para birimlerinin birbirlerine olan görece değerlerinin alınıp satıldığı, kaldıraç da içerebilen foreks piyasalarına veya dayanak varlığın açılış ile kapanış fiyatı arasındaki farkın, mevcut pozisyonun yönüne göre nakit olarak hesaba yansıtıldığı CFD (Fark Sözleşmeleri)’lere 24 saat İş Yatırım güvencesiyle ulaşmanızı sağlayan Meta Trader 5 tabanlı elektronik işlem platformudur.
+ Detaylı bilgiye buradan ulaşabilirsiniz.
+ İş Bankası İşlem Kanalları
+ Pay (hisse senedi) alım ve satımı yapmak isteyen İş Bankası müşterileri aşağıdaki İş Bankası kanallarını kullanarak emir iletebilir.
+ İşCep Mobil Borsa 
+ İşCep 
+ İş Bankası İnternet Şubesi 
+ İş Bankası Borsa İşlem Platformu 
+ İş Bankası Çözüm Merkezi 
+ İş Bankası Şubeleri
+ Borsa İstanbul'da Vadeli İşlem Sözleşmelerinde işlem yapmak isteyen yatırımcılar; İş Bankası İşCep VİOP Mobil Borsa kanalını kullanarak emir iletebilirler. Detaylı bilgi için lütfen tıklayın .
+ İşCep Yurt Dışı Piyasalar ile Avrupa, Amerika ve Asya’da faaliyet gösteren 20'nin üzerinde borsada Hisse Senedi ve Futures işlemleri yapılabilir. Detaylı bilgi için lütfen tıklayın .
+ Diğer İşlem Kanalları
+ Yatırımcıların piyasa verilerini izlemek için tercih ettiği;
+ Matriks E-Broker
+ Matriks Trader
+ Matriks Auto Trader(Kahin)
+ Matriks Mobil IQ
+ Forinvest Mobil
+ Forinvest FX Plus
+ İdeal Data
+ İdeAlgo 
+ aracılığıyla da İş Yatırım hesaplarınıza erişerek BİST Pay Piyasası ve VİOP emirlerinizi iletebilirsiniz.
+ Bu veri yayın ekranlarını kullanıyorsanız kurum seçiminden İş Yatırım seçerek TradeMaster kullanıcı adı ve şifreniz ile hesaplarınızı görüntüleyebilir ve işlem yapabilirsiniz.
+ İş Yatırım Menkul Değerler A.Ş. müşterileri alım satım emirlerini İş Yatırım Genel Müdürlük Satış Birimleri, İş Yatırım Şubeleri, Elektronik İşlem Kanalları (internet, mobil kanallar, veri ekranları, işlem platformları) aracılığıyla verebilirler. İş Yatırım’ın dijital kanallarına ve emir iletimi iş akışına Resmi Duyurular sayfamızda yer alan “ Emir İletim İş Akışı ” dokümanından ulaşabilirsiniz.
+ Güncel araştırma raporlarımıza 
+İş Yatırım Araştırma sitesinden ulaşabilirsiniz. 
+ Raporları Gör 
+ Araştırma Raporları
+ Günlük 
+ Haftalık 
+ Yurtiçi 
+ Yurtdışı 
+ 18
+Ağu Sektör Raporu: Sigorta: Aylık Prim Üretimi - Temmuz 
+ Sektör Raporu: Sigorta: Aylık Prim Üretimi - Temmuz 
+ 13
+Ağu İş Yatırım - Şirket Raporu: Logo Yazılım 2Ç25 Kar Analizi 
+ İş Yatırım - Şirket Raporu: Logo Yazılım 2Ç25 Kar Analizi 
+ 14
+Mar İş Yatırım - SGMK Günlük Bülten 14.3.2025 
+ İş Yatırım - SGMK Günlük Bülten 14.3.2025 
+ Tüm Raporlar 
+ 19
+Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) 
+ İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) 
+ 13
+Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) 
+ İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) 
+ 29
+Oca İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) 
+ İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) 
+ Tüm Raporlar 
+ 14
+Şub İş Yatırım - Günlük Yabancı Oranları Tablosu 14.02.2017 
+ İş Yatırım - Günlük Yabancı Oranları Tablosu 14.02.2017 
+ 10
+Şub İş Yatırım - Piyasalarda Bugün 10.02.2017 
+ İş Yatırım - Piyasalarda Bugün 10.02.2017 
+ 10
+Şub İş Yatırım - Günlük Yabancı Oranları Tablosu 10.02.2017 
+ İş Yatırım - Günlük Yabancı Oranları Tablosu 10.02.2017 
+ Tüm Raporlar 
+ 19
+Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) 
+ İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) 
+ 13
+Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) 
+ İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) 
+ 29
+Oca İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) 
+ İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) 
+ Tüm Raporlar 
+ Duyurular
+ Resmi Duyurular 
+ Sermaye Piyasası İşlem Duyuruları 
+ VİOP Risk Parametreleri Güncellemesi 27.11.2026/2181 30.11.2026 
+ VİOP Risk Parametreleri Güncellemesi 12.11.2026/2178 13.11.2026 
+ VİOP Risk Parametreleri Güncellemesi 27.10.2026/2176 30.10.2026 
+ Profesyonel Müşteri ve Nitelikli Yatırımcı Statüleri... 27.10.2026 
+ VİOP Risk Parametreleri Güncellemesi 13.10.2026/2174 14.10.2026 
+ VİOP Risk Parametreleri Güncellemesi 29.09.2026/2171 30.09.2026 
+ Tüm Resmi Duyurular 
+ Türkiye İş Bankası-Özet-SPK Onayına Sunulan-2026 04.11.2026 
+ Türkiye İş Bankası-IBD-SPK Onayına Sunulan-2026 04.11.2026 
+ Türkiye İş Bankası-SPAN-SPK Onayına Sunulan-2026 04.11.2026 
+ İş Yatırım Varant - İBD Tadil Metni 18.03 04.11.2026 
+ İş Yatırım Varant - İhraççı Bilgi Dokümanı 18.03 04.11.2026 
+ İş Yatırım Varant - ÖZET 18.03 04.11.2026 
+ Tüm Duyurular 
+ HERKESE BORSA 
+ İş Yatırım güvencesiyle tamamen dijital ve şubesiz deneyim sunan yeni nesil süper uygulamamız Herkese Borsa! 
+ HEMEN KEŞFET 
+ Ajanda
+ Yurt İçi 
+ Yurt Dışı 
+ 30 
+ Kas 
+ İşsizlik Oranı 10:00 
+ Ülke: Türkiye; Beklenti: -; Gerçekleşen: 8.3%; 
+ 30 
+ Kas 
+ Toplam İhracat (milyon usd/aylık) 10:00 
+ Ülke: Türkiye; Beklenti: 25.885; Gerçekleşen: 25.874; 
+ 30 
+ Kas 
+ Toplam İthalat (milyon usd /aylık) 10:00 
+ Ülke: Türkiye; Beklenti: 32.584; Gerçekleşen: 32.850; 
+ 30 
+ Kas 
+ Sanayi Üretimi (Geçici) (Aylık) MD 02:50 
+ Ülke: Japonya; Beklenti: -; Gerçekleşen: -; 
+ 30 
+ Kas 
+ Sanayi Üretimi (Geçici) (Yıllık) MD 02:50 
+ Ülke: Japonya; Beklenti: -; Gerçekleşen: -; 
+ 30 
+ Kas 
+ Tahmini Sanayi Üretimi (1 Ay Sonrası) 02:50 
+ Ülke: Japonya; Beklenti: -; Gerçekleşen: -; 
+ Tüm Ajanda 
+ +90 (212) 350 20 00 bilgi@isyatirim.com.tr 
+ SIKÇA SORULANLAR 
+ RESMİ DUYURULAR 
+ SİTE HARİTASI 
+ UYARI NOTU 
+ BİLGİ TOPLUMU HİZMETLERİ 
+ ZAMANAŞIMI 
+ İLETİŞİM 
+ TradeMaster, TradeMaster International, TradeMaster Mobile, TradeMaster İş Yatırım, TradeMaster FX, TradeMaster FX Plus, TradeMaster WEB, Herkese Borsa ve Geniş Açı İş Yatırım Menkul Değerler'in tescilli markalarıdır.
+ Bu sitede yer alan bilgiler “İş Yatırım Menkul Değerler A.Ş.” tarafından genel bilgilendirme amacı ile hazırlanmıştır. Yatırım bilgi, yorum ve tavsiyeleri yatırım danışmanlığı kapsamında değildir ve sermaye piyasasındaki alım satım kararlarınızı destekleyecek yeterli bilgiyi içermeyebilir. Uyarı notu için lütfen tıklayınız .
+ Bu içeriğe ilişkin tüm telif hakları İş Yatırım Menkul Değerler A.Ş.’ye aittir. Bu içerik, açık iznimiz olmaksızın başkaları tarafından herhangi bir amaçla, kısmen veya tamamen çoğaltılamaz, dağıtılamaz, yayımlanamaz veya değiştirilemez.
+ Veriler Matriks Finansal Teknolojiler A.Ş. tarafından sağlanmaktadır. Uyarı notu için lütfen tıklayınız .
+ Site Creation & Technology by MagiClick 
+© 2026 
+ İş Yatırım Menkul Değerler A.Ş.
+ Site Creation & Technology by MagiClick 
+ Title
+ Uyarı Notu
+ Burada yer alan bilgiler İş Yatırım Menkul Değerler A.Ş. tarafından genel bilgilendirme amacı ile hazırlanmıştır. Yatırım Danışmanlığı hizmeti; aracı kurumlar, portföy yönetim şirketleri, mevduat kabul etmeyen bankalar ile müşteri arasında imzalanacak Yatırım Danışmanlığı sözleşmesi çerçevesinde sunulmaktadır. Burada yer alan yorum ve tavsiyeler, yorum ve tavsiyede bulunanların kişisel görüşlerine dayanmaktadır. Herhangi bir yatırım aracının alım-satım önerisi ya da getiri vaadi olarak yorumlanmamalıdır. Bu görüşler mali durumunuz ile risk ve gitiri tercihlerinize uygun olmayabilir. Bu nedenle, sadece burada yer alan bilgilere dayanarak yatırım kararı verilmesi beklentilerinize uygun sonuçlar doğurmayabilir.
+ Burada yer alan fiyatlar, veriler ve bilgilerin tam ve doğru olduğu garanti edilemez. Hesaplamalarda doğru olduğu düşünülen, genel kabul görmüş formüller tüm şirketler için kullanılmıştır. Şirket özelinde tek seferlik gelir/gider kalemleri ihtiva eden, farklı hesaplama yapılması gereken şirketlerde farklılıklar görülebilir. Hesaplamalar farklı kaynaklar ile karşılaştırıldığında değişik sonuçlar görülebilir. Veriler İş Yatırım Menkul Değerler A.Ş. tarafından güvenilir olduğuna inanılan kaynaklardan alınmıştır. Hesaplamalarda kullanılan verilerin ve hesaplanan değişkenlerin doğruluğu garanti edilemez. Yapılacak filtremeler sonucu ulaşılacak sonuçlar herhangi bir yatırım aracının alım-satım önerisi ya da getiri vaadi olarak yorumlanmamalıdır. Bu sonuçlara dayanarak yatırım kararı verilmesi beklentilerinize uygun sonuçlar doğurmayabilir. Hesaplamalarda veya teknoloji farklılıkları nedeni ile ortaya çıkabilecek hatalardan İş Yatırım Menkul Değerler A.Ş. sorumlu değildir.
+ BIST isim ve logosu 'Koruma Marka Belgesi' altında korunmakta olup izinsiz kullanılamaz, iktibas edilemez, değiştirilemez. BIST ismi altında açıklanan tüm bilgilerin telif hakları tamamen BIST'a ait olup, tekrar yayımlanamaz.
+ İş Yatırım Menkul Değerler A.Ş, kurumsal internet adreslerinde diğer kurumlara ait internet adresi bağlantılarına (link) yer verebilir. Ancak, söz konusu internet bağlantıları üzerinden erişilen adres ve sayfalarda yer alan bilgi ve içeriğin doğruluğu ve hukuka uygunluğu hususunda garanti vermemektedir ve sorumluluk kabul etmemektedir.
+ BIST piyasalarında oluşan tüm verilere ait telif hakları tamamen BIST’e ait olup, bu veriler tekrar yayınlanamaz. Pay Piyasası, Borçlanma Araçları Piyasası, Vadeli İşlem ve Opsiyon Piyasası verileri BIST kaynaklı en az 15 dakika gecikmeli verilerdir.
+ Dolandırıcılık Uyarısı
+ Değerli yatırımcılarımız,
+ Kurumumuz İş Yatırım Menkul Değerler A.Ş. ile ilişiği bulunmayan kişilerce Kurumumuzun, yöneticilerimizin ve çalışanlarımızın bilgileri kullanılmak suretiyle dolandırıcılık ve sahtecilik eylemi niteliği taşıyan faaliyetlere rastlanmaktadır. Kurumumuzca gerçekleştirilen faaliyetler resmi kurumlardan alınan izinler doğrultusunda yalnızca Kurumumuzca duyurulan resmi kanallardan gerçekleştirilmekte olup Kurumumuzun, yöneticilerinin ve çalışanlarının isim, ünvan, logo, görsel ve ses verisi vb. bilgileri kullanılarak gerçekleştirilen dolandırıcılık faaliyetlerine lütfen itibar etmeyiniz.
+ Kurumumuz ile ilgisi olmayan kişilerce tarafınıza iletilen davetlere ve bağlantılara kesinlikle giriş yapmayınız ve kişisel bilgilerinizi paylaşmayınız. Kurumumuzun, yöneticilerimizin ve çalışanlarımızın bu tarz yöntemlerle gerçekleştirdiği bir faaliyeti bulunmamakta olup tarafınıza iletilen görsel ve ses verileri, gelişmiş yapay zeka teknolojileri (Deepfake) yöntemi kullanılarak Kurumumuzun, yöneticilerimizin ve çalışanlarımızın izni olmaksızın oluşturulmaktadır.
+ Kurumumuzca yasa dışı eylem ve faaliyet olduğu tespit edilenler için yasal mercilere ivedilikle bildirimler yapılmakta olup, benzer durumlarla karşılaşmanız halinde Kurumumuz ile 0212 350 20 00, 0850 721 57 00 numaralı telefon hatları ve/veya bilgi@isyatirim.com.tr e-posta adresi aracılığıyla iletişim sağlamanızı rica eder, ilginiz ve bildiriminiz için teşekkür ederiz.
+ Resmi sosyal medya hesaplarımız için tıklayınız .
+ SPK'nın dolandırıcılık suçlarına ilişkin duyurusu için tıklayınız .
+ SPK’nın telefon dolandırıcılığına ilişkin duyurusu için tıklayınız .
+ TSPB'nin dolandırıcılık olaylarına yönelik güvenlik uyarısı için tıklayınız .
+ Uyarı
+ Bazı devletlerde, izleyen sayfalardaki bilgilere erişim kanunen sınırlandırılmış olabilir.
+ Erişmeye çalıştığınız Taslak İzahname'nin elektronik versiyonu, Türkiye Cumhuriyeti Başbakanlık Sermaye Piyasası Kurulu'nun (" Sermaye Piyasası Kurulu ") onayına sunulmuştur ve Mavi Giyim Sanayi ve Ticaret A.Ş. (" Mavi ") tarafından 6362 sayılı Sermaye Piyasası Kanunu ve Sermaye Piyasası Kurulu tarafından belirlenmiş hüküm ve koşullar uyarınca bu internet sitesinde ve bu bilgilere güvenerek karar alınmaması temelinde, Türkiye'de yerleşik yatırımcılar olmak üzere yatırımcıların erişimine sunulmuştur.
+ Avrupa Ekonomik Alanı'nda, bu dokümanlar sadece Avrupa Ekonomik Alanı'na üye ülkelerdeki, İzahname Direktifi ( Prospectus Directive ) (Directive 2003/71/EC) 2(1)(e) maddesi uyarınca nitelikli yatırımcı sayılan kişilere (" Nitelikli Yatırımcılar ") hitaben düzenlenmiştir. Buna ek olarak, bu dokümanlar, Birleşik Krallık'ta sadece 2000 tarihli Finansal Hizmetler ve Pazarlar (Finansal Promosyon) Kanunu'na ilişkin 2005 tarihli Talimatı'nın ("Talimat") ( Financial Services Markets Act 2000 (Financial Promotion) Order 2005 ) 19(5) maddesi kapsamındaki yatırımlara ilişkin profesyonel deneyimi olan Nitelikli Yatırımcılar'a veya Talimat'ın 49(2)(a)-(d) maddesi kapsamındaki yüksek net değeri haiz tüzel kişilere veya sair surette hukuken iletilen kişilere (tüm bu kişiler hep birlikte " ilgili kişiler " olarak anılacaktır) hitaben düzenlenmiş olup, sadece onlara dağıtılacaktır. Dokümanların ilgili olduğu herhangi bir yatırım veya yatırım faaliyeti, sadece Birleşik Krallık‘taki ilgili kişilere ve Birleşik Krallık dışındaki herhangi bir Avrupa Ekonomik Alanı üyesi ülkesindeki Nitelikli Yatırımcılar'a açıktır ve sadece söz konusu kişilerce işleme konu edilebilir. İlgili menkul kıymetler yasaları uyarınca herhangi bir muafiyete tabi olmadığı sürece, ilgili Menkul Kıymetler doğrudan veya dolaylı olarak Avustralya'da, Kanada'da, Japonya'da, Suudi Arabistan'da, Amerika Birleşik Devletleri'nde veya konuya dair yasal düzenlemenin ihlaline yol açacak ya da tescili gerektirecek başkaca bir devlette veya söz konusu ülkelere hitaben arz edilemez, satılamaz, yeniden satışa tabi tutulamaz, teslim edilemez veya dağıtıma tabi tutulamaz.
+ İzleyen sayfalarda yer alan bilgiler, herhangi bir satış teklifi veya satın alma üzere teklifte bulunmaya teşvik olarak nitelendirilemeyeceği gibi; söz konusu menkul kıymetler, bu türden arz, pazarlama veya satışlarının, tescilden veya tescilden ya da vasıflandırmadan muafiyet muamelesinden önce yasaya aykırı addedileceği herhangi bir devlette satışa konu edilmeyecektir.
+ Bu bilgiler, özellikle Amerika Birleşik Devletleri'nde menkul kıymet satışı teklifi niteliği taşımamaktadır. 1933 tarihli Birleşik Devletler Menkul Kıymetler Kanunu ( US Securities Act of 1933 ) uyarınca, menkul kıymetler, tescil edilmedikçe veya tescilden muaf olmadıkça, Amerika Birleşik Devletleri'nde satılamaz veya halka arz edilemez. İzleyen sayfalarda söz edilen menkul kıymetler 1933 tarihli Birleşik Devletler Menkul Kıymetler Kanunu kapsamında tescil edilmemiştir ve edilmeyecektir. Bu menkul kıymetler Amerika Birleşik Devletleri'nde halka arz edilmeyecektir. 
+ Aşağıda bulunan “Devam” tuşuna basarak (i) Avustralya, Kanada, Japonya ya da Suudi Arabistan 'da veya Amerika Birleşik Devletleri'nde mukim olmadığınızı ya da şu anda Avustralya, Kanada, Japonya, Suudi Arabistan ya da Amerika Birleşik Devletleri'nde bulunmadığınızı ve (ii) Türkiye dışında bulunan birine takip eden sayfalarda bulunan hiçbir bilgiyi iletmeyeceğinizi ya da başka bir şekilde paylaşmayacağınızı beyan ve taahhüt etmektesiniz.
+ Taslak İzahname, [●] tarihi itibariyle en güncel bilgileri ihtiva etmektedir. Taslak İzahname halen Sermaye Piyasası Kurulu tarafından incelenmektedir ve henüz Sermaye Piyasası Kurulu tarafından yayımlanmamış veya onaylanmamıştır. Menkul Kıymetler'e ilişkin Türkiye'deki herhangi bir yatırım kararı Sermaye Piyasası Kurulu'nun ilgili yayımını ve onayını takiben verilmeli ve yatırımcıların bu kararları, İzahname bazında yaptıkları incelemelere dayanmalıdır.
+ "Bilgileri görmeye yetkiniz yoksa ya da ilgili bilgiyi görme izniniz olup olmadığı konusunda tereddüdünüz varsa, internet sitesinden çıkmak için lütfen buraya basınız."
+ Devam 
+ Kapat 
+ 
+
+=== LINKS ===
+PİYASA VERİLERİ -> javascript:;
+Yurt İçi Piyasalar -> javascript:;
+Uluslararası Piyasalar -> javascript:;
+ -> javascript:;
+BİZİ TANIYIN -> javascript:;
+Hakkımızda -> /tr-tr/bizi-taniyin/hakkimizda/Sayfalar/kisaca-is-yatirim.aspx
+Kısaca İş Yatırım -> /tr-tr/bizi-taniyin/hakkimizda/Sayfalar/kisaca-is-yatirim.aspx 
+Kurumsal Değerler, Misyon ve Vizyon -> /tr-tr/bizi-taniyin/hakkimizda/Sayfalar/kurumsal-degerler.aspx 
+Kronoloji -> /tr-tr/bizi-taniyin/hakkimizda/Sayfalar/kronoloji.aspx 
+Ortaklık Yapısı -> /tr-tr/bizi-taniyin/hakkimizda/Sayfalar/ortaklik-yapisi.aspx 
+Yönetim Kurulu -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Yatirimci_Iliskileri_Belgeler/kurumsal-yonetim/yonetim-ve-icra-kurulu/yonetim_kurulu_final.pdf 
+Yürütme Kurulu -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Yatirimci_Iliskileri_Belgeler/kurumsal-yonetim/yonetim-ve-icra-kurulu/yurutme_kurulu_final.pdf 
+Organizasyon Şeması -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Yatirimci_Iliskileri_Belgeler/kurumsal-yonetim/kurumsal-bilgiler/organizasyon_semasi_final.pdf 
+Sürdürülebilirlik ve Sosyal Sorumluluk -> /tr-tr/bizi-taniyin/hakkimizda/Sayfalar/surdurulebilirlik.aspx 
+İnsan Kaynakları -> /tr-tr/bizi-taniyin/insan-kaynaklari/Sayfalar/default.aspx
+İş Yatırım'da Kariyer -> /tr-tr/bizi-taniyin/insan-kaynaklari/Sayfalar/default.aspx#isYatirimdaKariyer 
+Ücret Politikası ve Yan Haklar -> /tr-tr/bizi-taniyin/insan-kaynaklari/Sayfalar/default.aspx#ucretPolitikasi 
+Performans ve Kariyer Yönetimi -> /tr-tr/bizi-taniyin/insan-kaynaklari/Sayfalar/default.aspx#performansKariyerYonetimi 
+İş Yatırım'da Hayat -> /tr-tr/bizi-taniyin/insan-kaynaklari/Sayfalar/default.aspx#isYatirimdaHayat 
+Yatırımcı İlişkileri -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx
+ISMEN -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx 
+Getiri Hesap Makinesi -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx#page-1 
+Temettü Ödemeleri -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx#page-2 
+Sermaye Artırımları -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx#page-3 
+İmtiyaz Bilgileri -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx#page-4 
+Özel Durum Açıklamaları -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx#page-5 
+Sıkça Sorulan Sorular -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/ismen.aspx#page-6 
+Finansal Raporlar -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/finansal-raporlar.aspx 
+Yatırımcı Sunumları -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/yatirimci-sunumlari.aspx 
+Kurumsal Yönetim -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/kurumsal-yonetim.aspx 
+ISMEN  Fiyat Performansı -> /tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse=ISMEN
+Yatırımcı İlişkileri  İletişim -> /tr-tr/bizi-taniyin/yatirimci-iliskileri/Sayfalar/yatirimci-iliskileri-iletisim.aspx
+Kapat -> javascript:;
+HİZMETLER -> javascript:;
+Kurumsal Finansman -> /tr-tr/hizmetler/kurumsal-finansman/hakkimizda/Sayfalar/default.aspx
+Hakkında -> /tr-tr/hizmetler/kurumsal-finansman/hakkimizda/Sayfalar/default.aspx 
+Hizmetler -> /tr-tr/hizmetler/kurumsal-finansman/hizmetlerimiz/Sayfalar/default.aspx 
+Tecrübeler -> /tr-tr/hizmetler/kurumsal-finansman/tecrubeler/Sayfalar/default.aspx 
+Ödüller -> /tr-tr/hizmetler/kurumsal-finansman/Sayfalar/oduller.aspx 
+Duyurular -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Sayfalar/default.aspx 
+İletişim Bilgisi -> /tr-tr/hizmetler/kurumsal-finansman/Sayfalar/iletisim-bilgisi.aspx 
+Yatırım Danışmanlığı -> /tr-tr/hizmetler/Sayfalar/yatirim-danismanligi.aspx
+Portföy Yönetimi -> /tr-tr/hizmetler/Sayfalar/portfoy-yonetimi.aspx
+Şubelerimiz -> /tr-tr/iletisim/Sayfalar/default.aspx#page-2
+Nasıl Hesap Açabilirim? -> /tr-tr/Sayfalar/nasil-hesap-acabilirim.aspx
+Kapat -> javascript:;
+ÜRÜNLER -> javascript:;
+Pay Piyasası -> /tr-tr/urunler/Sayfalar/pay-piyasasi.aspx
+Pay Piyasası İşleyişi -> /tr-tr/urunler/Sayfalar/pay-piyasasi-isleyisi.aspx 
+Pazarlar -> /tr-tr/urunler/Sayfalar/pazarlar.aspx 
+İşlem Saatleri -> /tr-tr/urunler/Sayfalar/islem-saatleri.aspx 
+Halka Arz -> /tr-tr/urunler/Sayfalar/halka-arz.aspx
+VİOP -> /tr-tr/urunler/Sayfalar/viop.aspx
+Teminatlar -> /tr-tr/urunler/Sayfalar/Teminatlar.aspx 
+İşlem Gören Kontratlar -> /tr-tr/urunler/Sayfalar/Islem-Goren-Kontratlar.aspx 
+Tezgahüstü Türev Ürünler -> /tr-tr/urunler/Sayfalar/tezgahustu-turev-urunler.aspx
+Repo -> /tr-tr/urunler/Sayfalar/repo.aspx
+Yatırım Fonları -> /tr-tr/urunler/Sayfalar/yatirim-fonlari.aspx
+Uluslararası Piyasalar -> /tr-tr/urunler/Sayfalar/uluslararasi-piyasalar.aspx
+Sabit Getirili Menkul Kıymetler -> /tr-tr/urunler/Sayfalar/sabit-getirili-menkul-kiymetler.aspx
+Foreks -> /tr-tr/urunler/Sayfalar/foreks.aspx
+İş Varant -> /tr-tr/urunler/Sayfalar/isvarant.aspx
+Yapılandırılmış Borçlanma Araçları -> /tr-tr/urunler/Sayfalar/yapilandirilmis-borclanma-araclari.aspx
+Piyasa Yapıcılığı -> /tr-tr/urunler/Sayfalar/piyasa-yapiciligi.aspx
+Likidite Sağlayıcılığı -> /tr-tr/urunler/Sayfalar/likidite-saglayiciligi.aspx
+Nemalandırma Politikası -> /tr-tr/urunler/Sayfalar/nemalandirma-politikasi.aspx
+Takasbank Merkezi Karşı Taraf (MKT) Hizmeti -> /tr-tr/urunler/Sayfalar/takasbank-merkezi-karsi-taraf-hizmeti.aspx
+Şubelerimiz -> /tr-tr/iletisim/Sayfalar/default.aspx#page-2
+Nasıl Hesap Açabilirim? -> /tr-tr/Sayfalar/nasil-hesap-acabilirim.aspx
+Kapat -> javascript:;
+ANALİZ -> javascript:;
+Analiz Özet -> /tr-tr/analiz/Sayfalar/default.aspx
+Hisse Senetleri -> /tr-tr/analiz/hisse/Sayfalar/default.aspx
+Tüm Hisse Senetleri -> /tr-tr/analiz/hisse/Sayfalar/default.aspx 
+Endeksler -> /tr-tr/analiz/hisse/Sayfalar/Endeksler.aspx 
+Temel Değerler ve Oranlar -> /tr-tr/analiz/hisse/Sayfalar/Temel-Degerler-Ve-Oranlar.aspx 
+Tarihsel Fiyat Bilgileri -> /tr-tr/analiz/hisse/Sayfalar/Tarihsel-Fiyat-Bilgileri.aspx 
+Gelişmiş Hisse Arama -> /tr-tr/analiz/hisse/Sayfalar/gelismis-hisse-arama.aspx
+İş Yatırım'ın Önerileri -> /tr-tr/analiz/Sayfalar/is-yatirimin-onerileri.aspx
+Hisse Tavsiyeleri -> /tr-tr/analiz/hisse/Sayfalar/takip-listesi.aspx
+Takip Listesi -> /tr-tr/analiz/hisse/Sayfalar/takip-listesi.aspx 
+Sektörel Öneri Sayıları -> /tr-tr/analiz/hisse/Sayfalar/oneri-sayilari.aspx#page-1 
+Toplam Öneri Sayıları -> /tr-tr/analiz/hisse/Sayfalar/oneri-sayilari.aspx#page-2 
+VİOP -> /tr-tr/analiz/Sayfalar/viop.aspx
+Döviz Kurları -> /tr-tr/analiz/Sayfalar/doviz-kurlari.aspx
+Tüm Döviz Kurları -> /tr-tr/analiz/Sayfalar/doviz-kurlari.aspx#page-1 
+Dolara Karşı GOÜ Para Birimleri -> /tr-tr/analiz/Sayfalar/doviz-kurlari.aspx#page-2 
+Emtia -> /tr-tr/analiz/Sayfalar/emtia.aspx
+SGMK -> /tr-tr/analiz/Sayfalar/sgmk.aspx
+Borsa Yatırım Fonları (BYF) -> /tr-tr/analiz/Sayfalar/borsa-yatirim-fonlari.aspx
+Araştırma Raporları -> /tr-tr/analiz/arastirma-raporlari/Sayfalar/default.aspx
+Haberler -> /tr-tr/analiz/haberler/Sayfalar/default.aspx
+Ajanda -> /tr-tr/analiz/Sayfalar/ajanda.aspx
+Yatırımcının  Hesap Makinesi -> /tr-tr/analiz/Sayfalar/hesaplama-araclari.aspx
+Kapat -> javascript:;
+ -> javascript:;
+Kapat -> javascript:;
+Nasıl Hesap Açabilirim? -> /tr-tr/Sayfalar/nasil-hesap-acabilirim.aspx
+bilgi@isyatirim.com.tr -> mailto:bilgi@isyatirim.com.tr
++ 90 (212) 350 24 24 -> tel:+902123502000
+Nasıl Hesap Açabilirim -> /tr-tr/Sayfalar/nasil-hesap-acabilirim.aspx
+Piyasa yorumlarını izlemek için Youtube kanalımıza abone 
+					olun! ABONE OL -> https://www.youtube.com/user/isyatirim?sub_confirmation=1
+tıklayın -> https://trademaster.com.tr/yurt-ici/trademaster-mobile
+tıklayın -> https://tmweb.isyatirim.com.tr/Kullanim-Kilavuzu.pdf
+buradan -> https://trademaster.com.tr/media/s4yal1ph/trademaster-masaustu-kurulum-proseduru.pdf
+tıklayın -> https://www.herkeseborsa.com.tr/
+tıklayın -> https://www.isvarant.com/piyasa-analiz/varant-mobil
+buradan -> https://trademaster.com.tr/foreks/
+İşCep Mobil Borsa -> https://www.isbank.com.tr/iscep-mobil-borsa
+İş Bankası Borsa İşlem Platformu -> https://www.isbank.com.tr/borsa-islem-platformu
+tıklayın -> https://www.isbank.com.tr/viop
+tıklayın -> https://www.isbank.com.tr/iscep-yurtdisi-piyasalar
+Emir İletim İş Akışı -> https://www.isyatirim.com.tr/tr-tr/Resmi-Duyurular/Documents/%C4%B0%C5%9F Yat%C4%B1r%C4%B1m Emir %C4%B0letim %C4%B0%C5%9F Ak%C4%B1%C5%9F%C4%B1.pdf
+Raporları Gör -> https://arastirma.isyatirim.com.tr/
+Günlük -> javascript:;
+Haftalık -> javascript:;
+Yurtiçi -> javascript:;
+Yurtdışı -> javascript:;
+18Ağu Sektör Raporu: Sigorta: Aylık Prim Üretimi - Temmuz -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20250818095202175_1.pdf
+Sektör Raporu: Sigorta: Aylık Prim Üretimi - Temmuz -> javascript:;
+13Ağu İş Yatırım - Şirket Raporu: Logo Yazılım 2Ç25 Kar Analizi -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20250813103554793_1.pdf
+İş Yatırım - Şirket Raporu: Logo Yazılım 2Ç25 Kar Analizi -> javascript:;
+14Mar İş Yatırım - SGMK Günlük Bülten 14.3.2025 -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20250314081712003_1.pdf
+İş Yatırım - SGMK Günlük Bülten 14.3.2025 -> javascript:;
+19Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20260219165113535_1.pdf
+İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) -> javascript:;
+13Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20260213133102009_1.pdf
+İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) -> javascript:;
+29Oca İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20260129181551621_1.pdf
+İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) -> javascript:;
+14Şub İş Yatırım - Günlük Yabancı Oranları Tablosu 14.02.2017 -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20170214082312739_1.pdf
+İş Yatırım - Günlük Yabancı Oranları Tablosu 14.02.2017 -> javascript:;
+10Şub İş Yatırım - Piyasalarda Bugün 10.02.2017 -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20170210100718197_1.pdf
+İş Yatırım - Piyasalarda Bugün 10.02.2017 -> javascript:;
+10Şub İş Yatırım - Günlük Yabancı Oranları Tablosu 10.02.2017 -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20170210081741684_1.pdf
+İş Yatırım - Günlük Yabancı Oranları Tablosu 10.02.2017 -> javascript:;
+19Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20260219165113535_1.pdf
+İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (9-13 Şubat 2026 Haftası) -> javascript:;
+13Şub İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20260213133102009_1.pdf
+İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (2-6 Şubat 2026 Haftası) -> javascript:;
+29Oca İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) -> /tr-tr/analiz/arastirma-raporlari/ArastirmaRaporlari/2_20260129181551621_1.pdf
+İş Yatırım - Odak Noktası: Para Nereye Gidiyor? (19-23 Ocak 2026 Haftası) -> javascript:;
+Resmi Duyurular -> javascript:;
+Sermaye Piyasası İşlem Duyuruları -> javascript:;
+ -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2181.pdf
+VİOP Risk Parametreleri Güncellemesi 27.11.2026/218130.11.2026 -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2181.pdf
+ -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2178.pdf
+VİOP Risk Parametreleri Güncellemesi 12.11.2026/217813.11.2026 -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2178.pdf
+ -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2176.pdf
+VİOP Risk Parametreleri Güncellemesi 27.10.2026/217630.10.2026 -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2176.pdf
+ -> /tr-tr/Resmi-Duyurular/Documents/İnternetSitesiDuyuru.pdf
+Profesyonel Müşteri ve Nitelikli Yatırımcı Statüleri...27.10.2026 -> /tr-tr/Resmi-Duyurular/Documents/İnternetSitesiDuyuru.pdf
+ -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2174.pdf
+VİOP Risk Parametreleri Güncellemesi 13.10.2026/217414.10.2026 -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup2174.pdf
+ -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup-2171.pdf
+VİOP Risk Parametreleri Güncellemesi 29.09.2026/217130.09.2026 -> /tr-tr/Resmi-Duyurular/Documents/GenelMektup-2171.pdf
+ -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/Türkiye İş Bankası-Özet-SPK Onayına Sunulan-2026.pdf
+Türkiye İş Bankası-Özet-SPK Onayına Sunulan-202604.11.2026 -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/Türkiye İş Bankası-Özet-SPK Onayına Sunulan-2026.pdf
+ -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/Türkiye İş Bankası-IBD-SPK Onayına Sunulan-2026.pdf
+Türkiye İş Bankası-IBD-SPK Onayına Sunulan-202604.11.2026 -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/Türkiye İş Bankası-IBD-SPK Onayına Sunulan-2026.pdf
+ -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/Türkiye İş Bankası-SPAN-SPK Onayına Sunulan-2026.pdf
+Türkiye İş Bankası-SPAN-SPK Onayına Sunulan-202604.11.2026 -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/Türkiye İş Bankası-SPAN-SPK Onayına Sunulan-2026.pdf
+ -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/İBDTadilMetni18.03.pdf
+İş Yatırım Varant - İBD Tadil Metni 18.0304.11.2026 -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/İBDTadilMetni18.03.pdf
+ -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/İBD18.03.pdf
+İş Yatırım Varant - İhraççı Bilgi Dokümanı 18.0304.11.2026 -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/İBD18.03.pdf
+ -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/ÖZET18.03.pdf
+İş Yatırım Varant - ÖZET 18.0304.11.2026 -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Documents/ÖZET18.03.pdf
+Tüm Duyurular -> /tr-tr/hizmetler/kurumsal-finansman/duyurular/Sayfalar/default.aspx
+HERKESE BORSA
+							
+							İş Yatırım güvencesiyle tamamen dijital ve şubesi -> https://www.herkeseborsa.com.tr/
+Yurt İçi -> javascript:;
+Yurt Dışı -> javascript:;
+Tüm Ajanda -> /tr-tr/analiz/Sayfalar/ajanda.aspx
++90 (212) 350 20 00 -> tel:+90 (212) 350 20 00
+bilgi@isyatirim.com.tr -> mailto:bilgi@isyatirim.com.tr
+ -> https://www.youtube.com/user/isyatirim
+ -> https://twitter.com/isyatirim
+ -> https://www.instagram.com/isyatirim
+ -> https://www.linkedin.com/company/is-investment
+ -> https://open.spotify.com/show/7wdHlpy9tcPhv2g6IpI97C?si=TYbwEGfRSSSMX0q7l_wdWQ
+UYARI NOTU -> javascript:;
+tıklayınız -> javascript:;
+ -> https://www.matriksdata.com/
+tıklayınız -> javascript:;
+MagiClick -> http://www.magiclick.com
+MagiClick -> http://www.magiclick.com
+bilgi@isyatirim.com.tr -> mailto:bilgi@isyatirim.com.tr
+tıklayınız -> https://www.isyatirim.com.tr/tr-tr/bizi-taniyin/hakkimizda/Documents/is_yatirim_resmi_sosyal_medya_hesaplari.pdf
+tıklayınız -> https://spk.gov.tr/data/66f535648f95db1f14c39097/Bas%C4%B1n Duyurusu_26092024.pdf
+tıklayınız -> https://spk.gov.tr/duyurular/basin-duyurulari/2025/telefon-dolandiriciligina-iliskin-duyuru_20250122
+tıklayınız -> https://tspb.org.tr/wp-content/uploads/2024/07/Dolandiricilik-Olaylarina-Yonelik-Guvenlik-Uyarisi-ve-Izinsiz-Sermaye-Piyasasi-Faaliyetlerine-Iliskin-Bilgilendirme-Metni.pdf
+Devam -> javascript:;
+Kapat -> javascript:;

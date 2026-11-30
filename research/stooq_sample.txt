@@ -1,0 +1,10 @@
+URL: https://stooq.com/q/d/l/?s=thyao.tr&i=d
+FINAL: https://stooq.com/q/d/l/?s=thyao.tr&i=d
+STATUS: 200
+CONTENT-TYPE: text/html; charset=utf-8
+BYTES: 796
+
+ 
+
+
+=== LINKS ===

@@ -1,0 +1,7 @@
+URL: https://www.borsaistanbul.com/tr/sayfa/24/pay-piyasasi
+FINAL: https://www.borsaistanbul.com/tr/sayfa/24/pay-piyasasi
+STATUS: -1
+CONTENT-TYPE: 
+BYTES: 45
+
+Remote end closed connection without response

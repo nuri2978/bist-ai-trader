@@ -1,0 +1,7 @@
+URL: https://www.investing.com/robots.txt
+FINAL: https://www.investing.com/robots.txt
+STATUS: 403
+CONTENT-TYPE: text/plain
+BYTES: 3
+
+403

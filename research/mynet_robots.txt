@@ -1,0 +1,14 @@
+URL: https://finans.mynet.com/robots.txt
+FINAL: https://finans.mynet.com/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain; charset=UTF-8
+BYTES: 216
+
+User-agent: Mediapartners-Google
+Disallow:
+
+User-agent: *
+Disallow: /haber/AnaSayfaHaberler/13Eylul2010/O1284362999256/0/Sigara-fiyatlarinda-indirim
+Disallow: /28687765/
+Disallow: /mobileapi/comments/
+Disallow: /api/

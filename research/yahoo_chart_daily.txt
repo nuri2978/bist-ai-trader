@@ -1,0 +1,10 @@
+URL: https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS?interval=1d&range=1mo
+FINAL: https://query1.finance.yahoo.com/v8/finance/chart/XU100.IS?interval=1d&range=1mo
+STATUS: 429
+CONTENT-TYPE: text/html
+BYTES: 19
+
+Too Many Requests 
+
+
+=== LINKS ===

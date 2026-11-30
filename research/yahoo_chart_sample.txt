@@ -1,0 +1,10 @@
+URL: https://query1.finance.yahoo.com/v8/finance/chart/THYAO.IS?interval=15m&range=5d
+FINAL: https://query1.finance.yahoo.com/v8/finance/chart/THYAO.IS?interval=15m&range=5d
+STATUS: 429
+CONTENT-TYPE: text/html
+BYTES: 19
+
+Too Many Requests 
+
+
+=== LINKS ===
