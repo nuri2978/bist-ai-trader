@@ -1,0 +1,20 @@
+name: research
+on:
+  push:
+    paths: ["tools/research_*"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y poppler-utils >/dev/null || true
+      - run: python3 tools/research_fetch.py research
+      - name: Commit research output back to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add research
+          git commit -m "research: fetched robots/terms/rules pages [skip ci]" || exit 0
+          git push origin HEAD:${GITHUB_REF_NAME}
