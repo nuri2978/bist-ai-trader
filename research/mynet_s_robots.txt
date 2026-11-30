@@ -1,0 +1,8 @@
+URL: https://s.mynet.com.tr/robots.txt
+FINAL: https://s.mynet.com.tr/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain; charset=utf-8
+BYTES: 44
+
+User-agent: *
+Disallow: /hddata/jsonData.js
