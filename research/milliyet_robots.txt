@@ -1,0 +1,44 @@
+URL: https://www.milliyet.com.tr/robots.txt
+FINAL: https://www.milliyet.com.tr/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain
+BYTES: 490
+
+User-agent: *
+Disallow: /root/
+Disallow: /arama/
+Disallow: /Milliyet.aspx
+Disallow: /api/
+
+User-agent: AmazonAdBot
+Allow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: quillbot.com
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: TurnitinBot
+Disallow: /

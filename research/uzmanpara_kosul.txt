@@ -1,0 +1,14 @@
+URL: https://www.milliyet.com.tr/kullanim-kosullari/
+FINAL: https://www.milliyet.com.tr/kullanim-kosullari/
+STATUS: 404
+CONTENT-TYPE: text/html; charset=utf-8
+BYTES: 2798
+
+ 404 hata sayfası 
+ 404 
+ Kısa Bir Ara 
+ Sayfa Bulunamadı.Elimizde olmayan nedenlerden dolayı kısa biraraveriyoruz. 5 saniye içinde ana sayfayayönlendirileceksiniz. Beklemek istemiyorsanız tıklayın. 
+ 
+
+=== LINKS ===
+tıklayın. -> https://www.milliyet.com.tr
