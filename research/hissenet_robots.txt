@@ -1,0 +1,58 @@
+URL: https://www.hisse.net/robots.txt
+FINAL: https://www.hisse.net/robots.txt
+STATUS: 200
+CONTENT-TYPE: text/plain; charset=UTF-8
+BYTES: 1678
+
+User-agent: *
+
+Allow: /
+
+Disallow: /topluluk/ajax.php
+Disallow: /topluluk/attachment.php
+Disallow: /topluluk/calendar.php
+Disallow: /topluluk/cron.php
+Disallow: /topluluk/editpost.php
+Disallow: /topluluk/image.php
+Disallow: /topluluk/login.php
+Disallow: /topluluk/lostpassword.php
+Disallow: /topluluk/member.php
+Disallow: /topluluk/memberlist.php
+Disallow: /topluluk/misc.php
+Disallow: /topluluk/newreply.php
+Disallow: /topluluk/newthread.php
+Disallow: /topluluk/online.php
+Disallow: /topluluk/password.php
+Disallow: /topluluk/printthread.php
+Disallow: /topluluk/profile.php
+Disallow: /topluluk/register.php
+Disallow: /topluluk/report.php
+Disallow: /topluluk/search.php
+Disallow: /topluluk/sendmessage.php
+Disallow: /topluluk/subscription.php
+Disallow: /topluluk/usercp.php
+Disallow: /topluluk/private.php
+Disallow: */*?s=
+Disallow: */*&p=
+Disallow: */*&do=
+Disallow: */*goto=
+Disallow: */*sort=
+Disallow: */*order=
+Disallow: */*filter=
+Disallow: */admincp/
+Disallow: */modcp/
+Disallow: */includes/
+Disallow: */install/
+Disallow: */kap/*
+Disallow: */bilanco/*
+Disallow: */widget-search.php
+
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/data-categories.xml
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/stocks.xml
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/gold.xml
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/indexes.xml
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/parity.xml
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/currency.xml
+Sitemap: https://www.hisse.net/sitemaps/pages/hissenet/crypto.xml
+Sitemap: https://www.hisse.net/sitemaps/hissenet-index.xml
+Sitemap: https://www.hisse.net/sitemaps/news-sitemap.xml

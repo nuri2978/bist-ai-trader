@@ -1,0 +1,437 @@
+URL: https://www.borsaistanbul.com/en/markets/equity-market/exchange-fees
+FINAL: https://www.borsaistanbul.com/en/markets/equity-market/exchange-fees
+STATUS: 200
+CONTENT-TYPE: text/html; charset=UTF-8
+BYTES: 81839
+
+ Exchange Fees | Borsa İstanbul A.Ş. 
+ Corporate 
+ About Borsa İstanbul 
+ Regulations Organization Legal Framework Milestones in Borsa İstanbul History International Memberships Corporate Identity Subsidiaries and Affiliates 
+ Regulations 
+ Human Resources 
+ Careers Training 
+ Publications 
+ Sustainability 
+ Library 
+ Markets 
+ Equity Market 
+ Market Functioning Markets Products Settlement Principles Trading Hours Exchange Fees 
+ Debt Securities Market 
+ Market Functioning Products Trading Hours Exchange Fees / Registration Fees Swap Market Money Market 
+ Derivatives Market (VIOP) 
+ Market Functioning Contract Specifications Futures Options Settlement and Risk Management Education 
+ Precious Metals And Diamond Market 
+ Precious Metals Market Precious Metals Lending Market Diamond and Precious Stones Market Responsible Precious Metal Supply Chain Trading Hours Borsa İstanbul Fee Schedule 
+ Audit and Market Surveillance Activities 
+ Audits on The Authenticity of The Notifications on Off-Exchange Fixed Income Transactions Audit of Data Vendors Surveillance of Members 
+ Companies 
+ Listed Companies 
+ Public Offering and Listing in Borsa İstanbul 
+ Public Disclosure Platform 
+ Bell-ringing Ceremony 
+ Indices 
+ BIST Stock Indices 
+ Benchmark Indices Sustainability Dividend Participation Corporate Governance Buyback SME Industrial IPO Liquid Market Sector City 
+ BIST-KYD Indices 
+ GDS CPI Lease Certificates Corporate Bond Government Eurobond Corporate Eurobond Repo Indices 1 Month Indicative Deposit 1 Month Indicative Profit Share Gold Price Fund 
+ BIST Sustainability Themed Debt Securities Indices 
+ BIST Commodity and Commodity Denominated Securities Indices 
+ BIST Strategy Indices 
+ Risk Control Leveraged And Short Indices 
+ TLREF 
+ TLREFK 
+ Methodologies and Changes 
+ Index Announcements 
+ Index Periodical Calendars 
+ Index Calculation Service 
+ Index Data 
+ Licensing of Indices 
+ Compliance with IOSCO Principles 
+ International Indices 
+ Index Membership Login 
+ Data 
+ Data 
+ Equity Market Data Debt Securities Market Data Derivatives Market Data Precious Metals And Diamond Market Index Data TLREF Data TLREFK Data Consolidated Data Daily Bulletin 
+ Data Dissemination 
+ Data Vendors Directory Borsa İstanbul Data Distribution Agreement Audit of Data Vendors Market Data Products Dissemination of other Exchanges' Data Borsa İstanbul Point-of-Presence in London Equinix LD5 Index Creation 
+ Historical Data Sales 
+ Technology 
+ BISTECH Technology 
+ Connectivity Protocols 
+ Technology Services 
+ Primary Data Center Co-location Time Server Service Risk Management 
+ Business Partners 
+ Colocated Brokers Service Vendors Network Providers Telecommunication Operators 
+ Technical Resources 
+ Announcements Technical Documents Test Environments 
+ Client Applications 
+ BISTECH CONNECT & VERDA 
+ Support & Contact 
+ Investor Relations 
+ Investor Relations 
+ Reports 
+ Corporate Governance 
+ General Assembly Meetings 
+ Contact Investor Relations 
+ Members 
+ Members List 
+ Granting Authorization to Trade 
+ Representation of Members 
+ Market Maker Members 
+ Participation Finance 
+ What is Participation Finance? 
+ Participation Shares and Indices 
+ Turkish State Mint Gold Certificate 
+ Participation ETFs 
+ Lease Certificates (sukuk) 
+ TLREFK 
+ Commodity Indices 
+ BIST-KYD Lease Certificates Indices 
+ Committed Transactions Market 
+ International Activities and Indices 
+ Investment Guide 
+ Markets 
+ Equity Market Debt Securities Market Derivatives Market (VIOP) Precious Metals And Diamond Market Private Market 
+ BISTECH Technology 
+ First Time Investors 
+ Investor Services 
+ Investor Rights, Corporate Governance and Sustainability 
+ Investor Protection and Market Surveillance 
+ Taxation 
+ O­fficial Information Resources 
+ Sustainability 
+ Sustainability 
+ BIST Sustainability Stock Indices 
+ BIST Sustainability Themed Debt Securities Indices 
+ BIST Sustainability 25 Index Futures 
+ Sustainability Guideline 
+ Sustainability and Corporate Social Responsibility in Borsa İstanbul 
+ Search 
+ TR 
+ Exchange Fees 
+ Markets 
+ Equity Market 
+ Markets 
+ Equity Market 
+ Market Functioning Markets Products Settlement Principles Trading Hours Exchange Fees 
+ Debt Securities Market 
+ Market Functioning Products 
+ Public Debt Instruments Private Sector Debt Instruments Lease Certificates Repo Eurobonds 
+ Trading Hours Exchange Fees / Registration Fees Swap Market 
+ Currency Swap Market Precious Metals Swap Market 
+ Money Market 
+ Derivatives Market (VIOP) 
+ Market Functioning 
+ Markets Trading Hours How to Trade VIOP? Orders Data Vendor Symbols - VIOP Correction of Erroneous Trade and Trade Cancellation Market Making Exchange Fee Taxation 
+ Contract Specifications 
+ Underlying Assets Contract Codes Quotation and Minimum Price Tick Maturity Months, Contract Maturity And The Last Trading Day Settlement Method Daily Settlement Prices Base Price And Daily Price Change Limits Strike Prices Final Settlement Prices 
+ Futures 
+ General Information Single Stock Futures Index Futures FX Futures Physically Delivered FX Futures Precious Metals Futures Metal Futures Energy Futures Foreign Index Futures Interest Rate Futures Government Bond Futures 
+ Options 
+ General Information Single Stock Options Equity Index Options USDTRY Options Pyhsically Delivered USDTRY Options 
+ Settlement and Risk Management 
+ Risk Management and Collateralization Clearing Basis Position Limits 
+ Education 
+ VIOP Guides 
+ Precious Metals And Diamond Market 
+ Precious Metals Market Precious Metals Lending Market Diamond and Precious Stones Market Responsible Precious Metal Supply Chain Trading Hours Borsa İstanbul Fee Schedule 
+ Audit and Market Surveillance Activities 
+ Audits on The Authenticity of The Notifications on Off-Exchange Fixed Income Transactions Audit of Data Vendors Surveillance of Members 
+ Exchange Fees 
+ Price Schedule of Exchange and Other Fees Borsa İstanbul Fee Schedule Order To Trade Ratio (OTR) Information Note 
+ Borsa Istanbul © 2013-2025
+All Rights Reserved.
+ Copyright and Disclaimer Notice 
+ Sitemap 
+ Protection of Personal Data 
+ Frequently Asked Questions 
+ Contact 
+ Information Society Services 
+ Error!
+ File not found!
+ Announcement
+ 
+
+=== LINKS ===
+ -> /en
+ -> /en
+Corporate -> /en/corporate
+About Borsa İstanbul -> /en/corporate/about-us
+Regulations -> /en/corporate/regulations
+Organization -> /en/corporate/about-us/organization
+Legal Framework -> /en/corporate/about-us/legal-framework
+Milestones in Borsa İstanbul History -> /en/corporate/about-us/milestones-borsa-istanbul-history
+International Memberships -> /en/corporate/about-us/international-memberships
+Corporate Identity -> /en/corporate/about-us/corporate-identity
+Subsidiaries and Affiliates -> /en/corporate/about-us/subsidiaries-and-affiliates
+Regulations -> /en/corporate/regulations
+Human Resources -> /en/corporate/human-resources
+Careers -> https://kariyer.borsaistanbul.com/#/home
+Training -> /en/corporate/human-resources/training
+Publications -> /en/corporate/publications
+Sustainability -> /en/corporate/sustainability
+Library -> /en/corporate/library
+Markets -> /en/markets
+Equity Market -> /en/markets/equity-market
+Market Functioning -> /en/markets/equity-market/market-functioning
+Markets -> /en/markets/equity-market/markets
+Products -> /en/markets/equity-market/products
+Settlement Principles -> /en/markets/equity-market/settlement-principles
+Trading Hours -> /en/markets/equity-market/trading-hours
+Exchange Fees -> /en/markets/equity-market/exchange-fees
+Debt Securities Market -> /en/markets/debt-securities-market
+Market Functioning -> /en/markets/debt-securities-market/market-functioning
+Products -> /en/markets/debt-securities-market/products
+Trading Hours -> /en/markets/debt-securities-market/trading-hours
+Exchange Fees / Registration Fees -> /en/markets/debt-securities-market/exchange-fees-registration-fees
+Swap Market -> /en/markets/debt-securities-market/swap-market
+Money Market -> /en/markets/debt-securities-market/money-market
+Derivatives Market (VIOP) -> /en/markets/viop
+Market Functioning -> /en/markets/viop/market-functioning
+Contract Specifications -> /en/markets/viop/contract-specifications
+Futures -> /en/markets/viop/futures
+Options -> /en/markets/viop/options
+Settlement and Risk Management -> /en/markets/viop/settlement-and-risk-management
+Education -> /en/markets/viop/education
+Precious Metals And Diamond Market -> /en/markets/precious-metals-and-diamond-market
+Precious Metals Market -> /en/markets/precious-metals-and-diamond-markets/precious-metals-market
+Precious Metals Lending Market -> /en/markets/precious-metals-and-diamond-markets/precious-metals-lending-market
+Diamond and Precious Stones Market -> /en/markets/precious-metals-and-diamond-markets/diamond-and-precious-stones-market
+Responsible Precious Metal Supply Chain -> /en/markets/precious-metals-and-diamond-markets/responsible-precious-metal-supply-chain
+Trading Hours -> /en/markets/precious-metals-and-diamond-markets/trading-hours
+Borsa İstanbul Fee Schedule -> /en/markets/precious-metals-and-diamond-markets/borsa-istanbul-fee-schedule
+Audit and Market Surveillance Activities -> /en/markets/audit-and-market-surveillance-activities
+Audits on The Authenticity of The Notifications on Off-Exchange Fixed Income Tra -> /en/markets/audit-and-market-surveillance-activities/audits-authenticity
+Audit of Data Vendors -> /en/data/data-dissemination/audit-data-vendors
+Surveillance of Members -> /en/markets/audit-and-market-surveillance-activities/surveillance-members
+Companies -> /en/companies
+Listed Companies -> /en/companies/listed-companies
+Public Offering and Listing in Borsa İstanbul -> /en/companies/public-offering-and-listing-borsa-istanbul
+Public Disclosure Platform -> /en/companies/public-disclosure-platform
+Bell-ringing Ceremony -> /en/companies/bell-ringing-ceremony
+Indices -> /en/indices
+BIST Stock Indices -> /en/indices/bist-stock-indices
+Benchmark Indices -> /en/indices/bist-stock-indices/benchmark-indices
+Sustainability -> /en/indices/bist-stock-indices/sustainability
+Dividend -> /en/indices/bist-stock-indices/dividend
+Participation -> /en/indices/bist-stock-indices/participation
+Corporate Governance -> /en/indices/bist-stock-indices/corporate-governance
+Buyback -> /en/indices/bist-stock-indices/buyback
+SME Industrial -> /en/indices/bist-stock-indices/sme-industrial
+IPO -> /en/indices/bist-stock-indices/ipo
+Liquid -> /en/indices/bist-stock-indices/liquid
+Market -> /en/bist-indices/bist-stock-indices/market
+Sector -> /en/indices/bist-stock-indices/sector
+City -> /en/indices/bist-stock-indices/city
+BIST-KYD Indices -> /en/indices/bist-kyd-indices
+GDS -> /en/indices/bist-kyd-indices/government-bond
+CPI -> /en/indices/bist-kyd-indices/cpi
+Lease Certificates -> /en/indices/bist-kyd-indices/lease-certificates
+Corporate Bond -> /en/indices/bist-kyd-indices/corporate-bond
+Government Eurobond -> /en/indices/bist-kyd-indices/government-eurobond
+Corporate Eurobond -> /en/indices/bist-kyd-indices/corporate-eurobond
+Repo Indices -> /en/indices/bist-kyd-indices/repo
+1 Month Indicative Deposit -> /en/indices/bist-kyd-indices/1-month-indicative-deposit
+1 Month Indicative Profit Share -> /en/indices/bist-kyd-indices/1-month-indicative-profit-share
+Gold Price -> /en/indices/bist-kyd-indices/gold-price
+Fund -> /en/indices/bist-kyd-indices/fund
+BIST Sustainability Themed Debt Securities Indices -> /en/indices/bist-sustainability-themed-debt-securities-indices
+BIST Commodity and Commodity Denominated Securities Indices -> /en/indices/bist-commodity-and-commodity-denominated-securities-indices
+BIST Strategy Indices -> /en/indices/bist-strategy-indices
+Risk Control -> /en/indices/bist-strategy-indices/risk-control
+Leveraged And Short Indices -> /en/indices/bist-strategy-indices/short
+TLREF -> /en/indices/tlref
+TLREFK -> /en/indices/tlrefk
+Methodologies and Changes -> /en/indices/methodologies-and-changes
+Index Announcements -> /en/indices/index-announcements
+Index Periodical Calendars -> /en/indices/index-periodical-calendars
+Index Calculation Service -> /en/indices/index-calculation-service
+Index Data -> /en/index/index-data
+Licensing of Indices -> /en/indices/licensing-indices
+Compliance with IOSCO Principles -> /en/indices/compliance-iosco-principles
+International Indices -> /en/indices/international-indices
+Index Membership Login -> /en/indices/index-membership-login
+Data -> /en/data
+Data -> /en/data
+Equity Market Data -> /en/data/equity-market-data
+Debt Securities Market Data -> /en/data/debt-securities-market-data
+Derivatives Market Data -> /en/data/derivatives-market-data
+Precious Metals And Diamond Market -> /en/data/precious-metals-and-diamond-market
+Index Data -> /en/index/index-data
+TLREF Data -> /en/indices/tlref
+TLREFK Data -> /en/indices/tlrefk
+Consolidated Data -> /en/data/consolidated-data
+Daily Bulletin -> /en/data/daily-bulletin
+Data Dissemination -> /en/data/data-dissemination
+Data Vendors Directory -> /en/data/data-dissemination/data-vendors-directory
+Borsa İstanbul Data Distribution Agreement -> /en/data/data-dissemination/borsa-istanbul-data-distribution-agreement
+Audit of Data Vendors -> /en/data/data-dissemination/audit-data-vendors
+Market Data Products -> /en/data/data-dissemination/market-data-products
+Dissemination of other Exchanges&#039; Data -> /en/data/data-dissemination/dissemination-other-exchanges-data
+Borsa İstanbul Point-of-Presence in London Equinix LD5 -> /en/data/data-dissemination/borsa-istanbul-point-presence-london-equinix-ld5
+Index Creation -> /en/data/data-dissemination/index-creation
+Historical Data Sales -> /en/data/historical-data-sales
+Technology -> /en/technology
+BISTECH Technology -> /en/bistech-technology
+Connectivity -> /en/bistech-technology/connectivity
+Protocols -> /en/bistech-technology/protocols
+Technology Services -> /en/technology/technology-services
+Primary Data Center -> /en/technology-services/primary-data-center
+Co-location -> /en/technology-services/co-location
+Time Server Service -> /en/technology-services/time-server-service
+Risk Management -> /en/technology-services/risk-management
+Business Partners -> /en/technology/business-partners
+Colocated Brokers -> /en/business-partners/colocated-brokers
+Service Vendors -> /en/technology/business-partners/service-vendors
+Network Providers -> /en/business-partners/network-providers
+Telecommunication Operators -> /en/business-partners/telecommunication-operators
+Technical Resources -> /en/technology/technical-resources
+Announcements -> /en/technical-resources/announcements
+Technical Documents -> /en/technical-resources/technical-documents
+Test Environments -> /en/technology/technical-resources/test-environments
+Client Applications -> /en/technology/client-applications
+BISTECH -> /en/client-applications/bistech
+CONNECT &amp; VERDA -> /en/technology/client-applications/connect-verda
+Support &amp; Contact -> /en/support-contact
+Investor Relations -> /en/investor-relations
+Investor Relations -> /en/investor-relations
+Reports -> /en/investor-relations/reports
+Corporate Governance -> /en/investor-relations/corporate-governance
+General Assembly Meetings -> /en/investor-relations/general-assembly-meetings
+Contact Investor Relations -> /en/investor-relations/contact-investor-relations
+Members -> /en/members
+Members List -> /en/members/member-list
+Granting Authorization to Trade -> /en/members/granting-authorization-trade
+Representation of Members -> /en/members/representation-members
+Market Maker Members -> /en/members/market-maker-members
+Participation Finance -> /en/participation-finance
+What is Participation Finance? -> /en/participation-finance
+Participation Shares and Indices -> /en/participation-shares-and-indices
+Turkish State Mint Gold Certificate -> /en/participation-finance/turkish-state-mint-gold-certificate
+Participation ETFs -> /en/participation-finance/participation-etfs
+Lease Certificates (sukuk) -> /en/participation-finance/lease-certificates
+TLREFK -> /en/indices/tlrefk
+Commodity Indices -> /en/indices/bist-commodity-and-commodity-denominated-securities-indices
+BIST-KYD Lease Certificates Indices -> /en/participation-finance/lease-certificates-0
+Committed Transactions Market -> /en/markets/debt-securities-market/market-functioning/committed-transactions-market
+International Activities and Indices -> /en/indices/international-indices
+Investment Guide -> /en/investment-guide
+Equity Market -> /en/investment-guide/markets/equity-market
+Debt Securities Market -> /en/investment-guide/markets/debt-securities-market
+Derivatives Market (VIOP) -> /en/investment-guide/markets/derivatives-market-viop
+Precious Metals And Diamond Market -> /en/investment-guide/markets/precious-metals-and-diamond-markets
+Private Market -> /en/investment-guide/markets/private-market
+BISTECH Technology -> /en/investment-guide/bistech-technology
+First Time Investors -> /en/investment-guide/first-time-investors
+Investor Services -> /en/investment-guide/investor-services
+Investor Rights, Corporate Governance and Sustainability -> /en/investment-guide/investor-rights-corporate-governance-and-sustainability
+Investor Protection and Market Surveillance -> /en/investment-guide/investor-protection-and-market-surveillance
+Taxation -> /en/investment-guide/taxation
+O­fficial Information Resources -> /en/investment-guide/o-fficial-information-resources
+Sustainability -> /en/corporate/sustainability
+Sustainability -> /en/corporate/sustainability
+BIST Sustainability Stock Indices -> /en/corporate/sustainability/bist-sustainability-stock-indices
+BIST Sustainability Themed Debt Securities Indices -> /en/corporate/sustainability/bist-sustainability-themed-debt-securities-indices
+BIST Sustainability 25 Index Futures -> /en/corporate/sustainability/bist-sustainability-25-index-futures
+Sustainability Guideline -> /en/corporate/sustainability/sustainability-guideline
+Sustainability and Corporate Social Responsibility in Borsa İstanbul -> /en/corporate/sustainability/sustainability-and-corporate-social-responsibility-borsa-istanbul
+TR -> /piyasalar/pay-piyasasi/borsa-paylari-ve-diger-ucretler
+Markets -> /en/markets
+Equity Market -> /en/markets/equity-market
+Markets -> /en/markets
+Equity Market -> /en/markets/equity-market
+Market Functioning -> /en/markets/equity-market/market-functioning
+Markets -> /en/markets/equity-market/markets
+Products -> /en/markets/equity-market/products
+Settlement Principles -> /en/markets/equity-market/settlement-principles
+Trading Hours -> /en/markets/equity-market/trading-hours
+Exchange Fees -> /en/markets/equity-market/exchange-fees
+Debt Securities Market -> /en/markets/debt-securities-market
+Market Functioning -> /en/markets/debt-securities-market/market-functioning
+Products -> /en/markets/debt-securities-market/products
+Public Debt Instruments -> /en/markets/debt-securities-market/products/public-debt-instruments
+Private Sector Debt Instruments -> /en/markets/debt-securities-market/products/private-sector-debt-instruments
+Lease Certificates -> /en/markets/debt-securities-market/products/lease-certificates
+Repo -> /en/markets/debt-securities-market/products/repo
+Eurobonds -> /en/markets/debt-securities-market/products/eurobonds
+Trading Hours -> /en/markets/debt-securities-market/trading-hours
+Exchange Fees / Registration Fees -> /en/markets/debt-securities-market/exchange-fees-registration-fees
+Swap Market -> /en/markets/debt-securities-market/swap-market
+Currency Swap Market -> /en/markets/debt-securities-market/swap-market/currency-swap-market
+Precious Metals Swap Market -> /en/markets/debt-securities-market/swap-market/precious-metals-swap-market
+Money Market -> /en/markets/debt-securities-market/money-market
+Derivatives Market (VIOP) -> /en/markets/viop
+Market Functioning -> /en/markets/viop/market-functioning
+Markets -> /en/markets/viop/market-functioning/markets
+Trading Hours -> /en/markets/viop/market-functioning/trading-hours
+How to Trade VIOP? -> /en/markets/viop/market-functioning/how-trade-viop
+Orders -> /en/markets/viop/market-functioning/orders
+Data Vendor Symbols - VIOP -> /en/markets/viop/market-functioning/data-vendor-symbols-viop
+Correction of Erroneous Trade and Trade Cancellation -> /en/markets/viop/market-functioning/correction-erroneous-trade-and-trade-cancellation
+Market Making -> /en/markets/viop/market-functioning/market-making
+Exchange Fee -> /en/markets/viop/market-functioning/exchange-fee
+Taxation -> /en/markets/viop/market-functioning/taxation
+Contract Specifications -> /en/markets/viop/contract-specifications
+Underlying Assets -> /en/markets/viop/contract-specifications/underlying-assets
+Contract Codes -> /en/markets/viop/contract-specifications/contract-codes
+Quotation and Minimum Price Tick -> /en/markets/viop/contract-specifications/quotation-and-minimum-price-tick
+Maturity Months, Contract Maturity And The Last Trading Day -> /en/markets/viop/contract-specifications/maturity-months
+Settlement Method -> /en/markets/viop/contract-specifications/settlement-method
+Daily Settlement Prices -> /en/markets/viop/contract-specifications/daily-settlement-prices
+Base Price And Daily Price Change Limits -> /en/markets/viop/contract-specifications/base-price-and-daily-price-change-limits
+Strike Prices -> /en/markets/viop/contract-specifications/strike-prices
+Final Settlement Prices -> /en/markets/viop/contract-specifications/final-settlement-prices
+Futures -> /en/markets/viop/futures
+General Information -> /en/markets/viop/futures/general-information
+Single Stock Futures -> /en/markets/viop/futures/single-stock-futures
+Index Futures -> /en/markets/viop/futures/index-futures
+FX Futures -> /en/markets/viop/futures/fx-futures
+Physically Delivered FX Futures -> /en/markets/viop/futures/physically-delivered-fx-futures
+Precious Metals Futures -> /en/markets/viop/futures/precious-metals-futures
+Metal Futures -> /en/markets/viop/futures/metal-futures
+Energy Futures -> /en/markets/viop/futures/energy-futures
+Foreign Index Futures -> /en/markets/viop/futures/foreign-index-futures
+Interest Rate Futures -> /en/markets/viop/futures/interest-rate-futures
+Government Bond Futures -> /en/markets/viop/futures/government-bond-futures
+Options -> /en/markets/viop/options
+General Information -> /en/markets/viop/options/general-information
+Single Stock Options -> /en/markets/viop/options/single-stock-options
+Equity Index Options -> /en/markets/viop/options/equity-index-options
+USDTRY Options -> /en/markets/viop/options/usdtry-options
+Pyhsically Delivered USDTRY Options -> /en/markets/viop/options/pyhsically-delivered-usdtry-options
+Settlement and Risk Management -> /en/markets/viop/settlement-and-risk-management
+Risk Management and Collateralization -> /en/markets/viop/settlement-and-risk-management/risk-management-and-collateralization
+Clearing Basis -> /en/markets/viop/settlement-and-risk-management/clearing-basis
+Position Limits -> /en/markets/viop/settlement-and-risk-management/position-limits
+Education -> /en/markets/viop/education
+VIOP Guides -> /en/markets/viop/education/viop-guides
+Precious Metals And Diamond Market -> /en/markets/precious-metals-and-diamond-market
+Precious Metals Market -> /en/markets/precious-metals-and-diamond-markets/precious-metals-market
+Precious Metals Lending Market -> /en/markets/precious-metals-and-diamond-markets/precious-metals-lending-market
+Diamond and Precious Stones Market -> /en/markets/precious-metals-and-diamond-markets/diamond-and-precious-stones-market
+Responsible Precious Metal Supply Chain -> /en/markets/precious-metals-and-diamond-markets/responsible-precious-metal-supply-chain
+Trading Hours -> /en/markets/precious-metals-and-diamond-markets/trading-hours
+Borsa İstanbul Fee Schedule -> /en/markets/precious-metals-and-diamond-markets/borsa-istanbul-fee-schedule
+Audit and Market Surveillance Activities -> /en/markets/audit-and-market-surveillance-activities
+Audits on The Authenticity of The Notifications on Off-Exchange Fixed Income Tra -> /en/markets/audit-and-market-surveillance-activities/audits-authenticity
+Audit of Data Vendors -> /en/data/data-dissemination/audit-data-vendors
+Surveillance of Members -> /en/markets/audit-and-market-surveillance-activities/surveillance-members
+Price Schedule of Exchange and Other Fees -> /files/price-schedule-of-exchange-and-other-fees-effective-from-may-4-2015.pdf
+Borsa İstanbul Fee Schedule -> /files/borsa-istanbul-fee-schedule.pdf
+Order To Trade Ratio (OTR) Information Note -> /files/order-to-trade-ratio-%28otr%29-information-note.pdf
+ -> https://datastore.borsaistanbul.com/
+ -> https://www.takasbank.com.tr/tr
+ -> https://www.mkk.com.tr/
+ -> https://www.bistozelpazar.com/
+Copyright and Disclaimer Notice -> /en/copyright-and-disclaimer-notice
+Sitemap -> /en/sitemap
+Protection of Personal Data -> /en/personal-data-processing-information
+Frequently Asked Questions -> /en/faq
+Contact -> /en/contact
+Information Society Services -> https://e-sirket.mkk.com.tr/?page=company&amp;company=13300#
+ -> https://twitter.com/borsaistanbul
+&nbsp; -> https://www.linkedin.com/company/borsaistanbul
+&nbsp; -> https://www.facebook.com/borsaistanbul
+&nbsp; -> https://www.youtube.com/borsaistanbul
+ -> https://www.instagram.com/borsaistanbul
