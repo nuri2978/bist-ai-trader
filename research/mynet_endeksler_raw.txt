@@ -1,0 +1,91 @@
+URL: https://finans.mynet.com/borsa/endeksler/
+FINAL: https://finans.mynet.com/borsa/endeksler/
+STATUS: 404
+CONTENT-TYPE: text/html; charset=UTF-8
+BYTES: 5079
+
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Üzgünüz, aradığınız sayfaya ulaşamadık...</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1,user-scalable=0">
+    <link rel="icon" href="https://s.mynet.com.tr/favicons/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="https://s.mynet.com.tr/favicons/favicon-194x194.png" type="image/png" sizes="194x194">
+    <link rel="icon" href="https://s.mynet.com.tr/favicons/favicon-96x96.png" type="image/png" sizes="96x96">
+    <link rel="icon" href="https://s.mynet.com.tr/favicons/android-chrome-192x192.png" type="image/png" sizes="192x192">
+    <link rel="icon" href="https://s.mynet.com.tr/favicons/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="shortcut icon" href="https://s.mynet.com.tr/favicons/favicon.ico" type="image/ico" sizes="16x16">
+    <meta name="description" content="Üzgünüz, aradığınız sayfaya ulaşamadık...">
+    <style>
+        body{background:#f2f2f2;font-family:PT Sans,sans-serif,arial;font-size:18px;line-height:23px;font-weight:400;color:#222}
+        .contact-content{ min-height: 98vH; display: flex; align-items: center; justify-content: flex-start,; flex-direction: column;}
+        .status-code{font-family: Arial; font-size: 170px; font-weight: bold; line-height: 160px; color: #003082;}
+        .status-text{ font-size: 38px; font-weight: 800; color: #003082; margin: 0 0 60px;}
+        .status-dec{text-align:center;font-weight:400;color:#282828}
+        .home-page-link{background:#263237;padding:15px;border-radius:50px;color:#fff;font-weight:500;margin:40px auto 20px;display:block;width:280px;text-decoration:none; font-size: 16px}
+        .btn-mynet-login{background:#fff;color:#003082;-webkit-box-shadow:0 6px 5px #0000004d;box-shadow:0 6px 5px #0000004d;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;border-radius:4px;width:200px;height:50px;border:none;position:relative;padding:0;margin-left:auto;margin-right:auto;-webkit-box-sizing:border-box;box-sizing:border-box}
+        .icon-mynet{background-image:url(https://img7.mynet.com/404/mynet-logo.svg);background-repeat:no-repeat;width:50px;height:26px; background-size: contain}
+        .btn-mynet-login span{margin-right:5px}
+        .btn-mynet-login .text,.btn-mynet-login span{position:relative;z-index:2}
+    </style>
+    <script>
+        if (typeof myChecker == 'undefined') {
+            function myChecker (condition, callback) {
+                if ('function' != typeof condition || 'function' != typeof callback ) {
+                    return false;
+                }
+                var checker = setInterval(function () {
+                    if (condition()) {
+                        callback()
+                        clearInterval(checker)
+                    }
+                },50);
+                setTimeout(function () {
+                    clearInterval(checker);
+                },5e3);
+            }
+        }
+
+        var timeleft = 10;
+        var downloadTimer = setInterval(function(){
+            if(timeleft <= 0){
+                clearInterval(downloadTimer);
+                document.location.href = "https://www.mynet.com";
+                return;
+            }
+            document.getElementById("countdown").innerHTML = timeleft;
+            timeleft -= 1;
+        }, 1e3);
+
+
+        <!-- Google Tag Manager -->
+        window.dataLayer = [{"version":4,"service_alias":"finans","error_code": "404", "visitor":null}];
+
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TTQ2B72');</script>
+    <!-- End Google Tag Manager -->
+
+    </script>
+
+</head>
+<body>
+<div id="ad-pageskin" class="ad-pageskin"><script>googletag.cmd.push(function() { googletag.display('ad-pageskin'); });</script></div>
+<div class="ad-kulesag" id="ad-kulesag"><script>googletag.cmd.push(function() { googletag.display('ad-kulesag'); });</script></div>
+<main class="contact-content">
+    <div class="masthead-adv" id="adv-masthead">
+        <script>googletag.cmd.push(function() { googletag.display('adv-masthead'); });</script>
+    </div>
+    <div class="status-dec">
+        <div class="status-code">404</div>
+        <div class="status-text">Sayfa bulunamadı</div>
+        <p style="margin:5px 0;">Üzgünüz, aradığınız sayfaya ulaşamadık...</p>
+        <span id="countdown">10</span> saniye içinde ana sayfaya yönlendirileceksiniz.
+        <a class="home-page-link btn-mynet-login" href="https://mynet.com" title="Mynet"><span class="icon-mynet"></span> anasayfaya dön</a>
+    </div>
+</main>
+</body>
+</html>
