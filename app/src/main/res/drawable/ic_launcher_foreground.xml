@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 108dp adaptive icon: candlesticks with a tulip-red bar and a blue trend line. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="@color/ic_red" android:strokeWidth="2" android:pathData="M38,38 L38,72" />
+    <path android:fillColor="@color/ic_red" android:pathData="M34,46 h8 v16 h-8 z" />
+    <path android:strokeColor="@color/ic_green" android:strokeWidth="2" android:pathData="M54,32 L54,70" />
+    <path android:fillColor="@color/ic_green" android:pathData="M50,40 h8 v22 h-8 z" />
+    <path android:strokeColor="@color/ic_green" android:strokeWidth="2" android:pathData="M70,30 L70,62" />
+    <path android:fillColor="@color/ic_green" android:pathData="M66,34 h8 v20 h-8 z" />
+    <path android:strokeColor="@color/ic_blue" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M30,76 L46,64 L60,60 L78,42" />
+</vector>

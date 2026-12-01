@@ -64,9 +64,12 @@ class PublicWebProvider(
         if (candidates.isEmpty()) throw DataSourceException.NotSupported("bu zaman dilimini sunan kaynak yok (${tf?.label})")
         for (s in candidates) {
             if (limiter.isBackingOff(s.name)) { errors[s.name] = DataSourceException.RateLimited(429, null); continue }
-            val wait = limiter.waitMs(s.name, "$symbol|${tf?.code}")
+            val wait = limiter.waitMs(s.name, symbol)
+            // Short waits (gap between requests) are slept; a repeated request for the same symbol
+            // inside its window is refused so that the caller serves its cache instead.
+            if (wait > MAX_SLEEP_MS) throw DataSourceException.Throttled(wait)
             if (wait > 0) delay(wait)
-            limiter.recordRequest(s.name, "$symbol|${tf?.code}")
+            limiter.recordRequest(s.name, symbol)
             try {
                 val r = block(s)
                 limiter.recordSuccess(s.name)
@@ -102,6 +105,8 @@ class PublicWebProvider(
         withSource(symbol, timeframe) { it.bars(symbol, timeframe, fromMs, toMs) }
 
     override suspend fun quote(symbol: String): Quote = withSource(symbol, null) { it.quote(symbol) }
+
+    companion object { const val MAX_SLEEP_MS = 5_000L }
 
     /** Fetches the same window from two sources (if available) to compare them. */
     suspend fun crossCheck(symbol: String, tf: Timeframe, fromMs: Long, toMs: Long): Double? {

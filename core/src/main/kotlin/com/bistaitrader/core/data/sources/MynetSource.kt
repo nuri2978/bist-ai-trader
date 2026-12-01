@@ -50,7 +50,7 @@ class MynetSource(
     private val mutex = Mutex()
     private var slugs: Map<String, String> = emptyMap()
     private var slugsAt = 0L
-    /** One page answers every timeframe: cache it briefly so D1 + H1 + quote cost one request. */
+    /** One page answers every timeframe and the quote: cached for a minute, so a symbol costs at most one request per minute. */
     private val pageCache = HashMap<String, Pair<Long, Parsed>>()
 
     data class Row(val time: Long, val close: Double, val high: Double, val low: Double, val volume: Double)
@@ -77,7 +77,7 @@ class MynetSource(
 
     private suspend fun load(symbol: String): Parsed {
         val now = clock()
-        mutex.withLock { pageCache[symbol]?.let { (t, p) -> if (now - t < 55_000L) return p } }
+        mutex.withLock { pageCache[symbol]?.let { (t, p) -> if (now - t < PAGE_CACHE_MS) return p } }
         val html = http.get(pageUrl(symbol), headers()).text
         val p = parse(html)
         mutex.withLock { pageCache[symbol] = now to p }
@@ -185,6 +185,8 @@ class MynetSource(
 
     companion object {
         const val MARKER = "initChartData("
+        /** One page per symbol per minute at most (it serves daily, hourly bars and the quote). */
+        const val PAGE_CACHE_MS = 60_000L
         val INDEX_SLUGS = mapOf("XU100" to "xu100-bist-100", "XU030" to "xu030-bist-30", "XBANK" to "xbank-bist-banka")
     }
 }

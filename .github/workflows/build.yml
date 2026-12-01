@@ -1,0 +1,102 @@
+name: build
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Release signing key (optional secrets)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > release.jks
+            printf 'storeFile=release.jks\nstorePassword=%s\nkeyAlias=bistaitrader\nkeyPassword=%s\n' "$KEYSTORE_PASSWORD" "$KEYSTORE_PASSWORD" > keystore.properties
+            echo "Signing with the release key from secrets"
+          else
+            echo "No KEYSTORE_BASE64 secret: the APK is signed with the runner's debug key"
+          fi
+
+      - name: Build release APK
+        run: ./gradlew --no-daemon --stacktrace :app:assembleRelease
+
+      - name: Verify APK (apksigner)
+        run: |
+          APK=app/build/outputs/apk/release/app-release.apk
+          ls -l "$APK"
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          "$BT/apksigner" verify --verbose --print-certs "$APK"
+          "$BT/aapt2" dump badging "$APK" | head -5
+          sha256sum "$APK" | tee apk.sha256
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-release
+          path: app/build/outputs/apk/release/app-release.apk
+
+      - name: Cache Robolectric Android jars
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: robolectric-${{ hashFiles('gradle/libs.versions.toml', 'app/src/test/resources/robolectric.properties') }}
+
+      - name: Unit tests (core) + Robolectric UI tests (app)
+        # One retry: Robolectric downloads its Android jar from Maven Central on first use, which occasionally fails.
+        run: ./gradlew --no-daemon :core:test :app:testDebugUnitTest || (sleep 20 && ./gradlew --no-daemon :core:test :app:testDebugUnitTest)
+
+      - name: Live check against the real public source (informational)
+        continue-on-error: true
+        run: |
+          set +e
+          LIVE_SOURCES=1 ./gradlew --no-daemon :core:test --tests '*LiveSourcesTest*' --rerun-tasks
+          rc=$?
+          cat core/build/live-report.md || echo "no live report"
+          cat core/build/live-report.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          exit $rc
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-reports
+          path: |
+            core/build/reports/tests/
+            app/build/reports/tests/
+            core/build/live-report.md
+
+      - name: Publish GitHub Release (only after the tests above passed)
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=v1.0.0
+          [ "${GITHUB_REF_NAME}" = "main" ] || TAG="v1.0.0-${GITHUB_REF_NAME//\//-}"
+          {
+            echo "BIST AI Trader Android v1.0.0 — build ${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7}), branch ${GITHUB_REF_NAME}."
+            echo
+            echo "Release APK verified with apksigner; core unit tests and Robolectric UI tests passed."
+            echo "SHA-256: $(cut -d' ' -f1 apk.sha256)"
+            echo
+            echo "V1.0 never trades real money: all orders are virtual. Past results do not guarantee future results."
+            echo
+            if [ -f core/build/live-report.md ]; then cat core/build/live-report.md; else echo "(Live data report unavailable in this run.)"; fi
+          } > notes.md
+          gh release delete "$TAG" --cleanup-tag -y || true
+          gh release create "$TAG" app/build/outputs/apk/release/app-release.apk \
+            --target "$GITHUB_SHA" --title "BIST AI Trader Android $TAG" --notes-file notes.md --prerelease=$([ "$TAG" = v1.0.0 ] && echo false || echo true)

@@ -138,6 +138,20 @@ class DataSourcesTest {
         assertTrue(events.any { it is SourceEvent.Switched && it.to == "B" })
     }
 
+    @Test fun secondRequestForSameSymbolWithinAMinuteIsRefusedNotSlept() = runTest {
+        var now = 1_000_000L
+        val src = FakeSource("A") { oneBar }
+        val p = PublicWebProvider(listOf(src), RateLimiter(clock = { now }, perSymbolMs = 60_000, globalGapMs = 0))
+        p.bars("THYAO", Timeframe.D1, 0, Long.MAX_VALUE)
+        try { p.bars("THYAO", Timeframe.D1, 0, Long.MAX_VALUE); fail() } catch (e: DataSourceException.Throttled) {
+            assertTrue(e.waitMs in 1..60_000)
+        }
+        p.bars("AKBNK", Timeframe.D1, 0, Long.MAX_VALUE) // other symbols are not affected
+        now += 60_000
+        p.bars("THYAO", Timeframe.D1, 0, Long.MAX_VALUE)
+        assertEquals(3, src.calls)
+    }
+
     @Test fun allSourcesFailingIsReportedAndStructureChangeIsFlagged() = runTest {
         val limiter = RateLimiter(clock = { 0L }, perSymbolMs = 0, globalGapMs = 0)
         val a = FakeSource("A") { throw IllegalStateException("unexpected token") }

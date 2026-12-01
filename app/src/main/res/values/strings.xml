@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BIST AI Trader</string>
+    <string name="channel_signals">AL/SAT sinyalleri</string>
+    <string name="channel_signals_silent">Sinyaller (sessiz)</string>
+    <string name="channel_orders">Emir ve portföy</string>
+    <string name="channel_source">Veri kaynağı</string>
+    <string name="channel_service">Seans izleme (kalıcı)</string>
+</resources>

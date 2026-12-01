@@ -31,6 +31,8 @@ sealed class DataSourceException(message: String, cause: Throwable? = null) : Ex
     class Network(cause: Throwable) : DataSourceException(cause.message ?: "network", cause)
     class NotSupported(detail: String) : DataSourceException(detail)
     class NoData(detail: String) : DataSourceException(detail)
+    /** Asked again for the same symbol inside the politeness window: use the cached data. */
+    class Throttled(val waitMs: Long) : DataSourceException("throttled ${'$'}waitMs ms")
     /** Every configured public source is backing off or failing. */
     class AllSourcesFailed(val errors: Map<String, DataSourceException>) : DataSourceException("all sources failed: ${errors.keys}")
 
@@ -42,6 +44,7 @@ sealed class DataSourceException(message: String, cause: Throwable? = null) : Ex
         is Network -> "Bağlantı kurulamadı"
         is NotSupported -> "Desteklenmiyor: $message"
         is NoData -> "Veri yok: $message"
+        is Throttled -> "İstek sınırı: ${waitMs / 1000} sn sonra yeniden denenecek"
         is AllSourcesFailed -> "Hiçbir herkese açık kaynağa ulaşılamadı: " +
             errors.entries.joinToString("; ") { "${it.key}: ${it.value.userMessage()}" }
     }
