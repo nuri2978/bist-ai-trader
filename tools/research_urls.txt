@@ -1,6 +1,5 @@
-# round 6: Investing.com terms (user asked to use tr.investing.com for the demo)
-investing_tr_terms https://tr.investing.com/about-us/terms-and-conditions
-investing_en_terms https://www.investing.com/about-us/terms-and-conditions
-investing_tr_robots2 https://tr.investing.com/robots.txt
-investing_ise100_raw https://tr.investing.com/indices/ise-100
-# rerun
+# round 7: Mynet list + index page
+mynet_list_raw https://finans.mynet.com/borsa/hisseler/
+mynet_endeks_raw https://finans.mynet.com/borsa/endeks/xu100-bist-100/
+mynet_endeksler_raw https://finans.mynet.com/borsa/endeksler/
+mynet_akbnk_raw https://finans.mynet.com/borsa/hisseler/akbnk-akbank/
