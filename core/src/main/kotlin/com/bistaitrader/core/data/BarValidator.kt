@@ -18,7 +18,8 @@ import kotlin.math.abs
 object BarValidator {
     data class Result(val bars: List<Candle>, val issues: List<String>, val offTick: Int)
 
-    fun validate(raw: List<Candle>, tf: Timeframe, rules: BistRules, closedBefore: Long): Result {
+    /** [checkTicks] = false for index values, which are not traded on the tick grid. */
+    fun validate(raw: List<Candle>, tf: Timeframe, rules: BistRules, closedBefore: Long, checkTicks: Boolean = true): Result {
         val issues = ArrayList<String>()
         var bad = 0; var outside = 0; var forming = 0
         val ok = raw.filter { c ->
@@ -41,7 +42,7 @@ object BarValidator {
             val misaligned = dedup.count { (it.time / 60_000L) % tf.minutes != 0L }
             if (misaligned > 0) issues += "$misaligned mum zaman dilimine hizalı değil"
         }
-        val offTick = dedup.count { !rules.ticks.isOnTick(it.close) }
+        val offTick = if (checkTicks) dedup.count { !rules.ticks.isOnTick(it.close) } else 0
         if (offTick > 0) issues += "$offTick mum kapanışı fiyat adımına uymuyor (düzeltilmiş fiyat olabilir)"
         return Result(dedup, issues, offTick)
     }

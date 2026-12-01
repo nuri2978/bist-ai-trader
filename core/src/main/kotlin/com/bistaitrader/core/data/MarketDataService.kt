@@ -4,6 +4,7 @@ import com.bistaitrader.core.market.BistRules
 import com.bistaitrader.core.model.Candle
 import com.bistaitrader.core.model.SourceStatus
 import com.bistaitrader.core.model.Timeframe
+import com.bistaitrader.core.model.Watchlists
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import java.util.concurrent.ConcurrentHashMap
@@ -91,14 +92,14 @@ class MarketDataService(
         val overlap = store.latest(src, symbol, tf, OVERLAP)
         val from = overlap.firstOrNull()?.time ?: (now - historyDays(tf) * 86_400_000L)
         val raw = provider.bars(symbol, tf, from, visibleNow)
-        val v = BarValidator.validate(raw, tf, rules(), closedBefore = visibleNow)
+        val v = BarValidator.validate(raw, tf, rules(), closedBefore = visibleNow, checkTicks = !Watchlists.isIndex(symbol))
         val issues = v.issues.toMutableList()
         val diff = if (overlap.isNotEmpty()) BarValidator.maxDifferencePct(overlap, v.bars) else null
         if (diff != null && diff > BarValidator.CROSS_SOURCE_WARN_PCT) {
             issues += "Kaynaklar arası fiyat farkı %${"%.1f".format(diff)}: geçmiş yeniden indirildi"
             store.clear(src, symbol, tf)
             val full = provider.bars(symbol, tf, now - historyDays(tf) * 86_400_000L, visibleNow)
-            val v2 = BarValidator.validate(full, tf, rules(), closedBefore = visibleNow)
+            val v2 = BarValidator.validate(full, tf, rules(), closedBefore = visibleNow, checkTicks = !Watchlists.isIndex(symbol))
             if (v2.bars.isNotEmpty()) store.upsert(src, symbol, tf, v2.bars)
         } else if (v.bars.isNotEmpty()) {
             store.upsert(src, symbol, tf, v.bars)

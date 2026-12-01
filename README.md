@@ -204,8 +204,36 @@ Her sinyalde **"Neden?"**: gösterge değerleri veya modelin en etkili 3 özelli
   kaydırma, piyasa emri, limit emri ve iptali, analiz raporu, bot anahtarı, küçük telefon ve
   tablet ekranları, Room 1→2 geçişinde verinin korunması, API anahtarının yalnızca şifreli
   saklanması, lisanslı API hatasında kullanıcıya sorulması.
+- Sayılar: çekirdekte 45 JVM testi (1'i canlı kontrol, yalnızca CI'da çalışır), uygulamada
+  14 Robolectric testi.
 - **Canlı kontrol (CI'da ayrı, bilgilendirici adım)**: Mynet'ten XU100 ve BIST30 günlük verisi
   çekilir, her hisse değerlendirilir ve rapor release notlarına eklenir.
+
+## Gerçek veriyle test sonuçları (CI, 01.12.2026)
+
+CI'daki canlı kontrol adımı Mynet Finans'tan XU100 ve BIST30 hisselerinin günlük verisini çekti:
+01.12.2025–30.11.2026 arası, hisse başına ~252 günlük mum. Ayrıntılı tablo her release'in
+notlarında yer alır.
+
+- Bölme: %60 eğitim / %20 doğrulama / %20 test. Test dönemi yaklaşık **son 51 işlem günü**
+  (yaklaşık Eylül–Kasım 2026). Bu çok kısa bir dönem; sonuçlar istatistiksel olarak zayıftır.
+- Masraflar: komisyon %0,15 + BSMV + borsa payı, 1 adım kayma, 15 dk gecikme.
+- **30 hisseden 22'sinde** doğrulama döneminde ortalama günlük net getirisi pozitif strateji
+  çıkmadı; bot bu hisselerde **nakitte** kalır.
+- Strateji seçilen 8 hissede test dönemi:
+  - **Günlük net %1 hedefine ulaşılan gün oranı: %8,1** (tüm hisse-günleri birlikte).
+  - Ortalama günlük net getiri: **−%0,22**. En kötü gün: −%9,97.
+  - Hissenin kendi al-tut getirisini geçen: 4/8. XU100 al-tut getirisini geçen: 6/8 (bu
+    dönemde XU100 −%18,5 düştü, dolayısıyla "endeksi geçmek" çoğu zaman "daha az kaybetmek"
+    demek).
+  - Test döneminde pozitif toplam getiri yalnızca 2 hissede (THYAO Bollinger dönüşü +%8,25,
+    ancak hissenin al-tut getirisi +%10,05'ti; OYAKC AI modeli +%2,23).
+- **Sonuç:** bu veri ve dönemde hiçbir strateji günlük net %1 hedefine düzenli olarak
+  yaklaşmadı. Çoğu hissede en dürüst bot kararı nakitte kalmaktı. Gün içi (15 dk/1 saat)
+  stratejiler gerçek veriyle değerlendirilemedi: site 15 dk mum sunmuyor, 1 saatlik geçmiş ise
+  uygulama kullanıldıkça birikiyor.
+
+Geçmiş başarı gelecekteki sonucu garanti etmez.
 
 ## Mimari
 

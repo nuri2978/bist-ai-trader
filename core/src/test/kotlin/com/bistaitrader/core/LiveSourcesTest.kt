@@ -33,10 +33,10 @@ class LiveSourcesTest {
         val out = StringBuilder()
         out.appendLine("# Gerçek veri raporu (${Fmt.dateTime(now)})\n")
         out.appendLine("Kaynak: ${src.name} (herkese açık site, ≥${src.delayMinutes} dk gecikmeli, kişisel kullanım). Zaman dilimi: günlük mumlar.")
-        out.appendLine("Masraflar: komisyon ${costs.commissionRate * 100}% + BSMV ${costs.bsmvRate * 100}% (komisyon üzerinden) + borsa payı ${costs.exchangeFeeRate * 100}%; kayma ${costs.slippageTicks} fiyat adımı.")
+        out.appendLine("Masraflar: komisyon %${Fmt.number(costs.commissionRate * 100, 2)} + BSMV %${Fmt.number(costs.bsmvRate * 100, 0)} (komisyon üzerinden) + borsa payı %${Fmt.number(costs.exchangeFeeRate * 100, 4)}; kayma ${costs.slippageTicks} fiyat adımı; gecikme 15 dk.")
         out.appendLine("Bölme: kronolojik %60 eğitim / %20 doğrulama / %20 test. Strateji doğrulamada seçilir, sonuçlar yalnızca TEST dönemine aittir.\n")
         val index = src.bars(Watchlists.INDEX, Timeframe.D1, 0, now)
-        val idxV = BarValidator.validate(index, Timeframe.D1, rules, now - 15 * 60_000L)
+        val idxV = BarValidator.validate(index, Timeframe.D1, rules, now - 15 * 60_000L, checkTicks = false)
         out.appendLine("XU100: ${idxV.bars.size} günlük mum (${idxV.bars.firstOrNull()?.let { Fmt.date(it.time) }} – ${idxV.bars.lastOrNull()?.let { Fmt.date(it.time) }}). Uyarılar: ${idxV.issues.joinToString().ifEmpty { "yok" }}\n")
         val q = src.quote("THYAO")
         out.appendLine("Örnek anlık fiyat (gecikmeli): THYAO ${Fmt.price(q.price)} ₺, önceki kapanış ${q.previousClose?.let { Fmt.price(it) }}\n")
@@ -55,7 +55,7 @@ class LiveSourcesTest {
                 val s = rep.selectedEval
                 val t = s?.test
                 fun p(x: Double?) = x?.let { Fmt.percent(it) } ?: "—"
-                out.appendLine("| $sym | ${rep.bars} | ${rep.selected?.title ?: "NAKİT"} | ${t?.let { Fmt.number(it.targetHitRatePct, 1) + "%" } ?: "—"} | ${p(t?.avgDailyReturnPct)} | ${p(t?.worstDayPct)} | ${t?.let { "-" + Fmt.percent(it.maxDrawdownPct).removePrefix("+") } ?: "—"} | ${p(t?.totalReturnPct)} | ${p(rep.buyHoldStock.totalReturnPct)} | ${p(rep.buyHoldIndex?.totalReturnPct)} | ${if (t == null) "—" else if (t.totalReturnPct > rep.buyHoldStock.totalReturnPct) "evet" else "HAYIR"} |")
+                out.appendLine("| $sym | ${rep.bars} | ${rep.selected?.title ?: "NAKİT"} | ${t?.let { "%" + Fmt.number(it.targetHitRatePct, 1) } ?: "—"} | ${p(t?.avgDailyReturnPct)} | ${p(t?.worstDayPct)} | ${t?.let { "-" + Fmt.percent(it.maxDrawdownPct).removePrefix("+") } ?: "—"} | ${p(t?.totalReturnPct)} | ${p(rep.buyHoldStock.totalReturnPct)} | ${p(rep.buyHoldIndex?.totalReturnPct)} | ${if (t == null) "—" else if (t.totalReturnPct > rep.buyHoldStock.totalReturnPct) "evet" else "HAYIR"} |")
             } catch (e: Exception) {
                 errors += "$sym: ${e.message}"
                 out.appendLine("| $sym | hata: ${e.message?.take(60)} |||||||||| ")
@@ -67,7 +67,7 @@ class LiveSourcesTest {
             val allDays = sel.flatMap { it.second.test.days }
             val hit = allDays.count { it.returnPct >= 1.0 - 1e-9 } * 100.0 / allDays.size
             out.appendLine("## Özet (strateji seçilen ${sel.size} hisse, test dönemi)")
-            out.appendLine("- Günlük net %1 hedefine ulaşılan gün oranı (tüm hisse-günleri): ${Fmt.number(hit, 1)}%")
+            out.appendLine("- Günlük net %1 hedefine ulaşılan gün oranı (tüm hisse-günleri): %${Fmt.number(hit, 1)}")
             out.appendLine("- Ortalama günlük net getiri: ${Fmt.percent(allDays.map { it.returnPct }.average(), 3)}")
             out.appendLine("- En kötü gün: ${Fmt.percent(allDays.minOf { it.returnPct })}")
             out.appendLine("- Al-tut'u (hisse) geçen: ${sel.count { it.second.test.totalReturnPct > it.first.buyHoldStock.totalReturnPct }} / ${sel.size}")
