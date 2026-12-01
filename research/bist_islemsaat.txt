@@ -1,7 +1,0 @@
-URL: https://www.borsaistanbul.com/tr/sayfa/2445/islem-saatleri
-FINAL: https://www.borsaistanbul.com/tr/sayfa/2445/islem-saatleri
-STATUS: -1
-CONTENT-TYPE: 
-BYTES: 45
-
-Remote end closed connection without response

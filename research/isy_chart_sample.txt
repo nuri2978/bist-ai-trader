@@ -1,9 +1,0 @@
-URL: https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/ChartData.aspx/IndexHistoricalAll?period=1440&from=20261101000000&to=20261127235959&endeks=THYAO.E.BIST
-FINAL: https://www.isyatirim.com.tr/_layouts/15/Isyatirim.Website/Common/ChartData.aspx/IndexHistoricalAll?period=1440&from=20261101000000&to=20261127235959&endeks=THYAO.E.BIST
-STATUS: 200
-CONTENT-TYPE: text/html
-BYTES: 0
-
-
-
-=== LINKS ===

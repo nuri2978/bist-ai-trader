@@ -94,7 +94,7 @@ object Evaluator {
     val SL_GRID = listOf(0.0, 1.0, 1.5, 2.0, 3.0, 5.0)
     const val MIN_TRADES = 3
 
-    fun minBars(intraday: Boolean) = if (intraday) Features.WARMUP + 400 else Features.WARMUP + 250
+    fun minBars(intraday: Boolean) = if (intraday) 400 else 200
 
     fun evaluate(
         symbol: String,
@@ -161,7 +161,7 @@ object Evaluator {
         val labels = Labels.build(candles, horizon, minMove)
         val train = (0 until max(0, s1 - horizon)).filter { feats[it] != null && labels[it] != null }
         val test = (s2 until candles.size).filter { feats[it] != null && labels[it] != null }
-        if (train.size < 100 || test.isEmpty() || train.map { labels[it] }.distinct().size < 2) return null
+        if (train.size < 60 || test.isEmpty() || train.map { labels[it] }.distinct().size < 2) return null
         val model = LogisticModel.train(train.map { feats[it]!! }, train.map { labels[it]!! })
         val p = train.map { model.predict(feats[it]!!) }.sorted()
         val buyTh = p[(p.size * 0.85).toInt().coerceAtMost(p.lastIndex)]

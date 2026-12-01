@@ -21,7 +21,8 @@ object Features {
         "Bollinger %B", "1 mumluk getiri", "4 mumluk getiri", "Hacim z-skoru", "Oynaklık (20 mum)",
         "XU100 getirisi (4 mum)", "Günün saati",
     )
-    const val WARMUP = 200
+    /** Bars needed before the first feature row (EMA 200 distance is 0 until EMA 200 exists). */
+    const val WARMUP = 60
 
     fun build(candles: List<Candle>, indexClose: List<Double?>?, intraday: Boolean): List<DoubleArray?> {
         val close = candles.map { it.close }
@@ -38,7 +39,7 @@ object Features {
             if (i < WARMUP) return@map null
             val e20 = ema20[i]; val e50 = ema50[i]; val e200 = ema200[i]; val r = rsi[i]; val h = macd.histogram[i]
             val up = bb.upper[i]; val lo = bb.lower[i]; val vs = volSma[i]
-            if (e20 == null || e50 == null || e200 == null || r == null || h == null || up == null || lo == null || vs == null) return@map null
+            if (e20 == null || e50 == null || r == null || h == null || up == null || lo == null || vs == null) return@map null
             val c = close[i]
             val window = rets.subList(i - 19, i + 1)
             val mean = window.average()
@@ -59,7 +60,7 @@ object Features {
                 h / c * 100,
                 (c / e20 - 1) * 100,
                 (c / e50 - 1) * 100,
-                (c / e200 - 1) * 100,
+                if (e200 != null) (c / e200 - 1) * 100 else 0.0,
                 if (up > lo) (c - lo) / (up - lo) - 0.5 else 0.0,
                 rets[i],
                 (c / close[i - 4] - 1) * 100,

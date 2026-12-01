@@ -1,7 +1,0 @@
-URL: https://www.borsaistanbul.com/robots.txt
-FINAL: https://www.borsaistanbul.com/robots.txt
-STATUS: 403
-CONTENT-TYPE: 
-BYTES: 9
-
-Forbidden

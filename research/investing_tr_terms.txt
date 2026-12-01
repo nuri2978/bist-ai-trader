@@ -1,7 +1,0 @@
-URL: https://tr.investing.com/about-us/terms-and-conditions
-FINAL: https://tr.investing.com/about-us/terms-and-conditions
-STATUS: 403
-CONTENT-TYPE: text/plain
-BYTES: 3
-
-403

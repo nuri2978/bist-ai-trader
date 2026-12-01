@@ -1,8 +1,0 @@
-URL: https://query1.finance.yahoo.com/robots.txt
-FINAL: https://query1.finance.yahoo.com/robots.txt
-STATUS: 200
-CONTENT-TYPE: text/plain
-BYTES: 26
-
-User-agent: *
-Disallow: /

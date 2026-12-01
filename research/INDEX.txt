@@ -1,4 +1,0 @@
-mynet_list_raw	200	368903	https://finans.mynet.com/borsa/hisseler/
-mynet_endeks_raw	200	218040	https://finans.mynet.com/borsa/endeks/xu100-bist-100/
-mynet_endeksler_raw	404	5079	https://finans.mynet.com/borsa/endeksler/
-mynet_akbnk_raw	200	297537	https://finans.mynet.com/borsa/hisseler/akbnk-akbank/

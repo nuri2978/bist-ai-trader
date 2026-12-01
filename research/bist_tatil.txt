@@ -1,7 +1,0 @@
-URL: https://www.borsaistanbul.com/tr/sayfa/27/tatil-gunleri
-FINAL: https://www.borsaistanbul.com/tr/sayfa/27/tatil-gunleri
-STATUS: -1
-CONTENT-TYPE: 
-BYTES: 45
-
-Remote end closed connection without response

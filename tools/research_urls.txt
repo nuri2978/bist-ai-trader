@@ -1,5 +1,0 @@
-# round 7: Mynet list + index page
-mynet_list_raw https://finans.mynet.com/borsa/hisseler/
-mynet_endeks_raw https://finans.mynet.com/borsa/endeks/xu100-bist-100/
-mynet_endeksler_raw https://finans.mynet.com/borsa/endeksler/
-mynet_akbnk_raw https://finans.mynet.com/borsa/hisseler/akbnk-akbank/
