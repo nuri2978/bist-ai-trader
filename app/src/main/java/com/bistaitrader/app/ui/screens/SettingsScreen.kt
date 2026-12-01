@@ -165,15 +165,15 @@ fun SettingsScreen(vm: AppViewModel) {
         // ------------------------------------------------ notifications
         SectionCard(title = "Bildirimler", modifier = Modifier.testTag("notifications")) {
             ChipRow(NotifyMode.entries.map { it.name to it.title }, s.notifyMode.name, { m -> vm.updateSettings { it.copy(notifyMode = NotifyMode.valueOf(m)) } }, tagPrefix = "notify_")
-            val now = System.currentTimeMillis()
+            val now = vm.now()
             LabelValue("Susturma", when {
                 s.mutedUntil == Long.MAX_VALUE -> "süresiz"
                 s.mutedUntil > now -> Fmt.dateTime(s.mutedUntil) + "'e kadar"
                 else -> "yok"
             })
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                OutlinedButton(onClick = { vm.updateSettings { it.copy(mutedUntil = System.currentTimeMillis() + 3_600_000L) } }, modifier = Modifier.testTag("mute_1h")) { Text("1 sa") }
-                OutlinedButton(onClick = { vm.updateSettings { it.copy(mutedUntil = System.currentTimeMillis() + 8 * 3_600_000L) } }) { Text("8 sa") }
+                OutlinedButton(onClick = { vm.updateSettings { it.copy(mutedUntil = vm.now() + 3_600_000L) } }, modifier = Modifier.testTag("mute_1h")) { Text("1 sa") }
+                OutlinedButton(onClick = { vm.updateSettings { it.copy(mutedUntil = vm.now() + 8 * 3_600_000L) } }) { Text("8 sa") }
                 OutlinedButton(onClick = { vm.updateSettings { it.copy(mutedUntil = Long.MAX_VALUE) } }) { Text("Süresiz") }
                 OutlinedButton(onClick = { vm.updateSettings { it.copy(mutedUntil = 0) } }) { Text("Aç") }
             }

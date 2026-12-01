@@ -13,7 +13,12 @@ import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeLeft
 import androidx.compose.ui.test.swipeRight
+import android.os.Looper
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
 import androidx.test.core.app.ActivityScenario
+import org.robolectric.Shadows.shadowOf
+import java.util.concurrent.TimeUnit
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.runBlocking
 import org.junit.After
@@ -44,11 +49,34 @@ class AppUiTest {
         waitTag("screen_market")
     }
 
+    /**
+     * Waits for [cond] while letting the paused Robolectric main looper advance in 50 ms steps
+     * (coroutines resumed on Main and delays then run as on a device). On timeout the visible
+     * texts are dumped so the CI log shows what the app was doing.
+     */
+    private fun waitOrDump(what: String, timeoutMs: Long = 30_000, cond: () -> Boolean) {
+        val looper = shadowOf(Looper.getMainLooper())
+        val deadline = System.nanoTime() + timeoutMs * 1_000_000
+        while (true) {
+            compose.waitForIdle()
+            if (cond()) return
+            if (System.nanoTime() > deadline) {
+                val texts = compose.onAllNodes(hasText("", substring = true), useUnmergedTree = true).fetchSemanticsNodes()
+                    .flatMap { n -> n.config.getOrNull(SemanticsProperties.Text)?.map { t -> t.text }.orEmpty() }
+                val p = runCatching { runBlocking { container().trading.portfolioNow() } }.getOrNull()
+                throw AssertionError("Timeout waiting for $what\nscreen=${texts.take(80)}\nnotices=${TestEnv.notices.takeLast(10)}\n" +
+                    "orders=${p?.orders}\npositions=${p?.positions}\nbot=${container().trading.botStatus.value}")
+            }
+            Thread.sleep(10)
+            looper.idleFor(50, TimeUnit.MILLISECONDS)
+        }
+    }
+
     private fun waitTag(tag: String, timeoutMs: Long = 30_000) =
-        compose.waitUntil(timeoutMs) { compose.onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().isNotEmpty() }
+        waitOrDump("tag $tag", timeoutMs) { compose.onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().isNotEmpty() }
 
     private fun waitText(text: String, timeoutMs: Long = 30_000) =
-        compose.waitUntil(timeoutMs) { compose.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty() }
+        waitOrDump("text $text", timeoutMs) { compose.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty() }
 
     private fun tab(route: String) { compose.onNodeWithTag("tab_$route").performClick(); waitTag("screen_$route") }
 
@@ -61,7 +89,7 @@ class AppUiTest {
         waitText("Test sitesi")
         waitText("15 dk gecikmeli")
         waitText("Herkese açık site – kişisel kullanım")
-        compose.onNodeWithText("Seans: Sürekli işlem").assertIsDisplayed()
+        waitText("Seans: Sürekli işlem")
         // Prices arrive from the (fake) delayed site.
         waitText("₺")
     }
@@ -76,7 +104,7 @@ class AppUiTest {
         compose.onNodeWithTag("notifications").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("battery").performScrollTo().assertIsDisplayed()
         compose.onNodeWithTag("mute_1h").performScrollTo().performClick()
-        compose.waitUntil(10_000) { runBlocking { container().settings.current().mutedUntil > 0 } }
+        waitOrDump("muted", 10_000) { runBlocking { container().settings.current().mutedUntil > 0 } }
     }
 
     @Test fun detailChartSignalAndMarketOrderFills() {
@@ -90,7 +118,7 @@ class AppUiTest {
         waitTag("signal_stance")
         compose.onNodeWithTag("qty").performScrollTo().performTextReplacement("5")
         compose.onNodeWithTag("place_order").performScrollTo().performClick()
-        compose.waitUntil(30_000) { runBlocking { container().trading.portfolioNow().positions.any { it.symbol == "THYAO" && it.qty == 5L } } }
+        waitOrDump("THYAO position", 30_000) { runBlocking { container().trading.portfolioNow().positions.any { it.symbol == "THYAO" && it.qty == 5L } } }
         tab("portfolio")
         compose.onNodeWithTag("positions").performScrollTo()
         waitText("THYAO · 5 lot")
@@ -105,11 +133,11 @@ class AppUiTest {
         val price = runBlocking { FakePublicSource().quote("AKBNK").price }
         compose.onNodeWithTag("limit").performScrollTo().performTextReplacement(String.format(java.util.Locale.ROOT, "%.2f", price * 0.95).replace('.', ','))
         compose.onNodeWithTag("place_order").performScrollTo().performClick()
-        compose.waitUntil(30_000) { runBlocking { container().trading.portfolioNow().pendingOrders.size == 1 } }
+        waitOrDump("pending order", 30_000) { runBlocking { container().trading.portfolioNow().pendingOrders.size == 1 } }
         tab("portfolio")
         val id = runBlocking { container().trading.portfolioNow().pendingOrders.single().id }
         compose.onNodeWithTag("cancel_$id").performScrollTo().performClick()
-        compose.waitUntil(30_000) { runBlocking { container().trading.portfolioNow().pendingOrders.isEmpty() } }
+        waitOrDump("cancelled", 30_000) { runBlocking { container().trading.portfolioNow().pendingOrders.isEmpty() } }
     }
 
     @Test fun analysisRunsEvaluationAndShowsHonestVerdict() {
@@ -125,7 +153,7 @@ class AppUiTest {
         launch()
         tab("bot")
         compose.onNodeWithTag("bot_switch").performClick()
-        compose.waitUntil(30_000) { container().trading.botStatus.value.isNotEmpty() }
+        waitOrDump("bot status", 30_000) { container().trading.botStatus.value.isNotEmpty() }
         compose.onNodeWithTag("bot_status").performScrollTo()
         assertTrue(runBlocking { container().settings.current().bot.enabled })
     }

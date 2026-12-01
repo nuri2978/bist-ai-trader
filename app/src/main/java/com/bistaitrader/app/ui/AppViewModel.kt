@@ -36,6 +36,9 @@ data class DetailState(
 )
 
 class AppViewModel(private val c: AppContainer) : ViewModel() {
+    /** App clock (System time in production, fixed in tests). */
+    fun now(): Long = c.clock()
+
     private val repo: TradingRepository = c.trading
 
     val settings: StateFlow<AppSettings> = c.settings.settings.stateIn(viewModelScope, SharingStarted.Eagerly, AppSettings())
@@ -127,7 +130,7 @@ class AppViewModel(private val c: AppContainer) : ViewModel() {
         val s = c.settings.current()
         if (on) {
             SessionWatchService.startIfInSession(context, s)
-            if (s.rules.calendar.phase(System.currentTimeMillis()) == com.bistaitrader.core.market.SessionPhase.CLOSED)
+            if (s.rules.calendar.phase(c.clock()) == com.bistaitrader.core.market.SessionPhase.CLOSED)
                 _message.value = "Seans kapalı; izleme seans saatlerinde uygulama açıldığında başlar"
         } else SessionWatchService.stop(context)
     }

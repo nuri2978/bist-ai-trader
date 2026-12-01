@@ -42,6 +42,7 @@ class AppContainer(
     store: androidx.datastore.core.DataStore<androidx.datastore.preferences.core.Preferences>? = null,
     clock: () -> Long = System::currentTimeMillis,
 ) {
+    val clock: () -> Long = clock
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     val http = HttpFetcher()
     val db: AppDatabase = db ?: AppDatabase.build(context)

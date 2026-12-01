@@ -35,7 +35,7 @@ fun MarketScreen(vm: AppViewModel, onOpen: (String) -> Unit) {
     val quotes by vm.quotes.collectAsStateWithLifecycle()
     val busy by vm.busy.collectAsStateWithLifecycle()
     LaunchedEffect(settings.watchlist) { if (quotes.isEmpty()) vm.refreshWatchlist() }
-    val phase = settings.rules.calendar.phase(System.currentTimeMillis())
+    val phase = settings.rules.calendar.phase(vm.now())
 
     Column(Modifier.fillMaxSize().testTag("screen_market")) {
         Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {

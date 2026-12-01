@@ -59,7 +59,7 @@ fun PortfolioScreen(vm: AppViewModel) {
     val price = { s: String -> quotes[s]?.quote?.price ?: p.trades.lastOrNull { it.symbol == s }?.price }
     val equity = p.equity(settings.costs, price)
     val unrealized = p.positions.sumOf { pos -> price(pos.symbol)?.let { settings.costs.sellCash(it, pos.qty) - pos.costBasis } ?: 0.0 }
-    val now = System.currentTimeMillis()
+    val now = vm.now()
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).testTag("screen_portfolio")) {
         Text("Sanal portföy", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(12.dp))
