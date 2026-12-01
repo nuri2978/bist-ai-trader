@@ -66,7 +66,7 @@ object Watchlists {
     const val INDEX = "XU100"
     val BIST30 = listOf(
         "AKBNK", "ALARK", "ARCLK", "ASELS", "ASTOR", "BIMAS", "EKGYO", "ENKAI", "EREGL", "FROTO",
-        "GARAN", "GUBRF", "HEKTS", "ISCTR", "KCHOL", "KONTR", "KOZAL", "KRDMD", "OYAKC", "PETKM",
+        "GARAN", "GUBRF", "HEKTS", "ISCTR", "KCHOL", "KONTR", "TRALT", "KRDMD", "OYAKC", "PETKM",
         "PGSUS", "SAHOL", "SASA", "SISE", "TCELL", "THYAO", "TOASO", "TUPRS", "YKBNK", "SOKM",
     )
     val DEFAULT = listOf(INDEX) + BIST30

@@ -144,12 +144,23 @@ class MynetSource(
 
     private fun isIntraday(rows: List<Row>, i: Int) = !isMidnight(rows[i].time)
 
-    /** Daily section = the tail of midnight rows whose spacing is at most 5 days (older rows are weekly). */
+    /**
+     * Daily section = the tail of midnight rows before the older weekly rows. A single long gap
+     * (a holiday week, e.g. 6 days around Kurban Bayramı) stays inside the daily section; the
+     * weekly region starts where two consecutive gaps are both ≥ 6 days.
+     */
     private fun daily(rows: List<Row>): List<Candle> {
         val mid = rows.filter { isMidnight(it.time) }
         if (mid.isEmpty()) return emptyList()
+        val day = 86_400_000L
+        fun gap(i: Int) = mid[i].time - mid[i - 1].time
         var start = mid.lastIndex
-        while (start > 0 && mid[start].time - mid[start - 1].time <= 5 * 86_400_000L) start--
+        while (start > 0) {
+            val g = gap(start)
+            val weekly = g >= 6 * day && (start - 1 == 0 || gap(start - 1) >= 6 * day)
+            if (weekly || g > 12 * day) break
+            start--
+        }
         val d = mid.subList(start, mid.size)
         return d.mapIndexed { i, r -> toCandle(r, if (i > 0) d[i - 1].close else null) }
     }

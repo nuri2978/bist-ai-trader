@@ -59,7 +59,8 @@ class DataSourcesTest {
         val rows = ArrayList<List<Number>>()
         // weekly rows (old), then daily rows, then today's 10-minute rows
         for (w in 0 until 5) rows += listOf(TestData.ms("2025-06-02") + w * 7 * 86_400_000L, 200 + w, 205 + w, 195 + w, 1_000_000)
-        val days = listOf("2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30")
+        // includes a 6-day holiday gap (26 May → 1 Jun 2026) that must not be mistaken for weekly data
+        val days = listOf("2026-05-21", "2026-05-22", "2026-05-25", "2026-05-26", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04")
         days.forEachIndexed { i, d -> rows += listOf(TestData.ms(d), 300.0 + i, 305.0 + i, 295.0 + i, 3_000_000.0) }
         for (k in 0 until 12) rows += listOf(TestData.ms("2026-12-01", "10:00") + k * 600_000L, 310.0 + k * 0.25, 310.5 + k * 0.25, 309.5 + k * 0.25, 600_000.0)
         return rows
@@ -79,7 +80,7 @@ class DataSourcesTest {
         mynetServer()
         val src = MynetSource(http, base()) { TestData.ms("2026-12-01", "12:30") }
         val d = src.bars("THYAO", Timeframe.D1, 0, Long.MAX_VALUE)
-        assertEquals(5, d.size) // weekly rows are not mistaken for daily bars
+        assertEquals(8, d.size) // weekly rows are not mistaken for daily bars, the holiday gap is kept
         assertEquals(300.0, d[1].open, 1e-9) // open estimated from the previous close, clamped into the range
         assertTrue(d.all { it.high >= maxOf(it.open, it.close) && it.low <= minOf(it.open, it.close) })
         val h = src.bars("THYAO", Timeframe.H1, 0, Long.MAX_VALUE)
@@ -88,7 +89,7 @@ class DataSourcesTest {
         assertEquals(311.25, h[0].close, 1e-9)
         val q = src.quote("THYAO")
         assertEquals(312.75, q.price, 1e-9)
-        assertEquals(304.0, q.previousClose!!, 1e-9)
+        assertEquals(307.0, q.previousClose!!, 1e-9)
         // list + one page; the page is cached for the 3 calls above
         assertEquals(2, server.requestCount)
         assertFalse(src.supports(Timeframe.M15))

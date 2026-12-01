@@ -268,6 +268,8 @@ class TradingRepository(
                 stances[sym] = StanceMemo(sv.inBuyZone, sv.zoneStart)
             } catch (e: NeedsDecision) {
                 return "Lisanslı API hata veriyor; Ayarlar'dan karar verin"
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
             } catch (e: Exception) {
                 failures++
             }
